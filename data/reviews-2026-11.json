@@ -1,8 +1,24 @@
 {
   "month": "2026-11",
-  "fetchedAt": "2026-11-29T10:51:35.129Z",
-  "reviewCount": 101,
+  "fetchedAt": "2026-11-29T19:03:06.278Z",
+  "reviewCount": 103,
   "reviews": [
+    {
+      "reviewId": "6052237335508312513",
+      "reviewer": "Benyamin Taghavi",
+      "rating": 5,
+      "text": "Aisia was great. Loved our food.",
+      "reviewDate": "2026-11-29T18:20:49.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6052203865508309167",
+      "reviewer": "Helena V",
+      "rating": 5,
+      "text": "Aisia was great! Overall fantastic experience",
+      "reviewDate": "2026-11-29T18:15:22.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6051218315508210792",
       "reviewer": "Robert",

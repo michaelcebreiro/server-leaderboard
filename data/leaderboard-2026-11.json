@@ -1,8 +1,8 @@
 {
   "month": "2026-11",
-  "processedAt": "2026-11-29T10:51:35.319Z",
-  "reviewCount": 101,
-  "qualifyingReviewCount": 98,
+  "processedAt": "2026-11-29T19:03:06.360Z",
+  "reviewCount": 103,
+  "qualifyingReviewCount": 100,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -40,18 +40,18 @@
     },
     {
       "rank": 6,
-      "server": "Michael",
+      "server": "Aisia",
       "count": 5
     },
     {
       "rank": 7,
-      "server": "Ashley",
-      "count": 4
+      "server": "Michael",
+      "count": 5
     },
     {
       "rank": 8,
-      "server": "Aisia",
-      "count": 3
+      "server": "Ashley",
+      "count": 4
     },
     {
       "rank": 9,
@@ -547,8 +547,20 @@
     },
     {
       "server": "Aisia",
-      "count": 3,
+      "count": 5,
       "reviews": [
+        {
+          "reviewer": "Benyamin Taghavi",
+          "text": "Aisia was great. Loved our food.",
+          "date": "2026-11-29",
+          "rating": 5
+        },
+        {
+          "reviewer": "Helena V",
+          "text": "Aisia was great! Overall fantastic experience",
+          "date": "2026-11-29",
+          "rating": 5
+        },
         {
           "reviewer": "Haley",
           "text": "Great family friendly restaurant with a great brunch. Aisia was kind and attentive!",
