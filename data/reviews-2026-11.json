@@ -1,8 +1,24 @@
 {
   "month": "2026-11",
-  "fetchedAt": "2026-11-28T21:14:36.896Z",
-  "reviewCount": 99,
+  "fetchedAt": "2026-11-29T02:15:58.926Z",
+  "reviewCount": 101,
   "reviews": [
+    {
+      "reviewId": "6051218315508210792",
+      "reviewer": "Robert",
+      "rating": 5,
+      "text": "It’s a great place to go enjoy a sporting event or two. Lots of TVs. Good food had great service from Annabelle. Can’t wait to go back again soon.",
+      "reviewDate": "2026-11-28T18:33:17.000Z",
+      "source": "OPENTABLE"
+    },
+    {
+      "reviewId": "6051218325508210793",
+      "reviewer": "Khelan",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-11-28T17:13:35.000Z",
+      "source": "OPENTABLE"
+    },
     {
       "reviewId": "6050200885508109457",
       "reviewer": "Jon de la Mothe",

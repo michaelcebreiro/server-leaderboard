@@ -1,8 +1,8 @@
 {
   "month": "2026-11",
-  "processedAt": "2026-11-28T21:14:36.997Z",
-  "reviewCount": 99,
-  "qualifyingReviewCount": 96,
+  "processedAt": "2026-11-29T02:15:59.050Z",
+  "reviewCount": 101,
+  "qualifyingReviewCount": 98,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -85,42 +85,42 @@
     },
     {
       "rank": 15,
-      "server": "attitude",
+      "server": "Annabel",
       "count": 1
     },
     {
       "rank": 16,
-      "server": "Ewan",
+      "server": "attitude",
       "count": 1
     },
     {
       "rank": 17,
-      "server": "Harrison",
+      "server": "Ewan",
       "count": 1
     },
     {
       "rank": 18,
-      "server": "Matteo",
+      "server": "Harrison",
       "count": 1
     },
     {
       "rank": 19,
-      "server": "Nicky",
+      "server": "Matteo",
       "count": 1
     },
     {
       "rank": 20,
+      "server": "Nicky",
+      "count": 1
+    },
+    {
+      "rank": 21,
       "server": "Alessia",
       "count": 0
     },
     {
-      "rank": 21,
-      "server": "Alex",
-      "count": 0
-    },
-    {
       "rank": 22,
-      "server": "Annabel",
+      "server": "Alex",
       "count": 0
     },
     {
@@ -253,6 +253,18 @@
           "reviewer": "Josee Gravelle",
           "text": "Family party for 25. Great food and the staff was amazing!  Thank you Karina and Nicky!",
           "date": "2026-11-07",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Annabel",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Robert",
+          "text": "It’s a great place to go enjoy a sporting event or two. Lots of TVs. Good food had great service from Annabelle. Can’t wait to go back again soon.",
+          "date": "2026-11-28",
           "rating": 5
         }
       ]
