@@ -1,8 +1,8 @@
 {
   "month": "2026-11",
-  "processedAt": "2026-11-30T10:24:47.800Z",
-  "reviewCount": 104,
-  "qualifyingReviewCount": 101,
+  "processedAt": "2026-11-30T23:34:57.187Z",
+  "reviewCount": 105,
+  "qualifyingReviewCount": 102,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -95,62 +95,62 @@
     },
     {
       "rank": 17,
-      "server": "Ewan",
+      "server": "Eli",
       "count": 1
     },
     {
       "rank": 18,
-      "server": "Harrison",
+      "server": "Ewan",
       "count": 1
     },
     {
       "rank": 19,
-      "server": "Matteo",
+      "server": "Harrison",
       "count": 1
     },
     {
       "rank": 20,
-      "server": "Nicky",
+      "server": "Matteo",
       "count": 1
     },
     {
       "rank": 21,
+      "server": "Nicky",
+      "count": 1
+    },
+    {
+      "rank": 22,
       "server": "Alessia",
       "count": 0
     },
     {
-      "rank": 22,
+      "rank": 23,
       "server": "Alex",
       "count": 0
     },
     {
-      "rank": 23,
+      "rank": 24,
       "server": "Blake",
       "count": 0
     },
     {
-      "rank": 24,
+      "rank": 25,
       "server": "Brooke",
       "count": 0
     },
     {
-      "rank": 25,
+      "rank": 26,
       "server": "Christina",
       "count": 0
     },
     {
-      "rank": 26,
+      "rank": 27,
       "server": "Colleen",
       "count": 0
     },
     {
-      "rank": 27,
-      "server": "Elaiza",
-      "count": 0
-    },
-    {
       "rank": 28,
-      "server": "Eli",
+      "server": "Elaiza",
       "count": 0
     },
     {
@@ -397,6 +397,18 @@
           "reviewer": "Hannah Carver",
           "text": "Matteo and Akiko were so great, really enjoyed our time at Local!!! Would come back again.",
           "date": "2026-11-07",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Eli",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Eleanor Rudkin",
+          "text": "Amazing experience as always! Thank you Eli!",
+          "date": "2026-11-30",
           "rating": 5
         }
       ]
