@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
-  "fetchedAt": "2026-11-29T19:03:06.278Z",
-  "reviewCount": 103,
+  "fetchedAt": "2026-11-30T01:22:12.389Z",
+  "reviewCount": 104,
   "reviews": [
     {
       "reviewId": "6052237335508312513",
@@ -18,6 +18,14 @@
       "text": "Aisia was great! Overall fantastic experience",
       "reviewDate": "2026-11-29T18:15:22.000Z",
       "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6052465425508335200",
+      "reviewer": "Lorri",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-11-29T02:57:58.000Z",
+      "source": "OPENTABLE"
     },
     {
       "reviewId": "6051218315508210792",
