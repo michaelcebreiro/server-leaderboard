@@ -1,0 +1,23 @@
+{
+  "month": "2026-12",
+  "fetchedAt": "2026-12-01T12:16:15.288Z",
+  "reviewCount": 2,
+  "reviews": [
+    {
+      "reviewId": "6055008385508588647",
+      "reviewer": "Jayson LeClair",
+      "rating": 5,
+      "text": "We stopped by on trivia night with the hotess Mia, the questions were great. The wings were some of the best I have had. Great spot with Sapporo on tap",
+      "reviewDate": "2026-12-01T07:37:32.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "5946916955497815388",
+      "reviewer": "Jo L",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-12-01T05:02:59.000Z",
+      "source": "GOOGLE"
+    }
+  ]
+}
