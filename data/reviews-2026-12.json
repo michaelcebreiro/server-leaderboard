@@ -1,8 +1,32 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-01T12:16:15.288Z",
-  "reviewCount": 2,
+  "fetchedAt": "2026-12-02T11:06:59.373Z",
+  "reviewCount": 5,
   "reviews": [
+    {
+      "reviewId": "6056842405508771239",
+      "reviewer": "Adrian Pinto",
+      "rating": 5,
+      "text": "Great experience for Trivia Night on Tuesday. Harrison was amazing. He was very fun and attentive! Will definitely come back.",
+      "reviewDate": "2026-12-02T02:14:36.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6056208655508708195",
+      "reviewer": "Roozbeh Tabian",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-12-01T22:00:29.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6056194965508706834",
+      "reviewer": "Jessica",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-12-01T14:48:45.000Z",
+      "source": "OPENTABLE"
+    },
     {
       "reviewId": "6055008385508588647",
       "reviewer": "Jayson LeClair",
