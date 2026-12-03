@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-02T11:06:59.453Z",
-  "reviewCount": 5,
-  "qualifyingReviewCount": 5,
+  "processedAt": "2026-12-03T13:28:43.098Z",
+  "reviewCount": 11,
+  "qualifyingReviewCount": 11,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -15,197 +15,197 @@
   "standings": [
     {
       "rank": 1,
+      "server": "Maria",
+      "count": 3
+    },
+    {
+      "rank": 2,
+      "server": "Tomi",
+      "count": 2
+    },
+    {
+      "rank": 3,
       "server": "Harrison",
       "count": 1
     },
     {
-      "rank": 2,
+      "rank": 4,
       "server": "Will",
       "count": 1
     },
     {
-      "rank": 3,
+      "rank": 5,
       "server": "Aisia",
       "count": 0
     },
     {
-      "rank": 4,
+      "rank": 6,
       "server": "Akiko",
       "count": 0
     },
     {
-      "rank": 5,
+      "rank": 7,
       "server": "Alessia",
       "count": 0
     },
     {
-      "rank": 6,
+      "rank": 8,
       "server": "Alex",
       "count": 0
     },
     {
-      "rank": 7,
+      "rank": 9,
       "server": "Annabel",
       "count": 0
     },
     {
-      "rank": 8,
+      "rank": 10,
       "server": "Ashley",
       "count": 0
     },
     {
-      "rank": 9,
+      "rank": 11,
       "server": "attitude",
       "count": 0
     },
     {
-      "rank": 10,
+      "rank": 12,
       "server": "Blake",
       "count": 0
     },
     {
-      "rank": 11,
+      "rank": 13,
       "server": "Brooke",
       "count": 0
     },
     {
-      "rank": 12,
+      "rank": 14,
       "server": "Carolina",
       "count": 0
     },
     {
-      "rank": 13,
+      "rank": 15,
       "server": "Christina",
       "count": 0
     },
     {
-      "rank": 14,
+      "rank": 16,
       "server": "Colleen",
       "count": 0
     },
     {
-      "rank": 15,
+      "rank": 17,
       "server": "Danielle",
       "count": 0
     },
     {
-      "rank": 16,
+      "rank": 18,
       "server": "Derka",
       "count": 0
     },
     {
-      "rank": 17,
+      "rank": 19,
       "server": "Elaiza",
       "count": 0
     },
     {
-      "rank": 18,
+      "rank": 20,
       "server": "Eli",
       "count": 0
     },
     {
-      "rank": 19,
+      "rank": 21,
       "server": "Ewan",
       "count": 0
     },
     {
-      "rank": 20,
+      "rank": 22,
       "server": "Jackie G",
       "count": 0
     },
     {
-      "rank": 21,
+      "rank": 23,
       "server": "Jackie N",
       "count": 0
     },
     {
-      "rank": 22,
+      "rank": 24,
       "server": "Kaitlyn M",
       "count": 0
     },
     {
-      "rank": 23,
+      "rank": 25,
       "server": "Kaitlyn S",
       "count": 0
     },
     {
-      "rank": 24,
+      "rank": 26,
       "server": "Kalypsa",
       "count": 0
     },
     {
-      "rank": 25,
+      "rank": 27,
       "server": "Karina",
       "count": 0
     },
     {
-      "rank": 26,
+      "rank": 28,
       "server": "Kayla",
       "count": 0
     },
     {
-      "rank": 27,
+      "rank": 29,
       "server": "Mackenzie",
       "count": 0
     },
     {
-      "rank": 28,
+      "rank": 30,
       "server": "Maggie",
       "count": 0
     },
     {
-      "rank": 29,
-      "server": "Maria",
-      "count": 0
-    },
-    {
-      "rank": 30,
+      "rank": 31,
       "server": "Matteo",
       "count": 0
     },
     {
-      "rank": 31,
+      "rank": 32,
       "server": "Matthew",
       "count": 0
     },
     {
-      "rank": 32,
+      "rank": 33,
       "server": "Meklit",
       "count": 0
     },
     {
-      "rank": 33,
+      "rank": 34,
       "server": "Michael",
       "count": 0
     },
     {
-      "rank": 34,
+      "rank": 35,
       "server": "Nicky",
       "count": 0
     },
     {
-      "rank": 35,
+      "rank": 36,
       "server": "Nicola",
       "count": 0
     },
     {
-      "rank": 36,
+      "rank": 37,
       "server": "Nina",
       "count": 0
     },
     {
-      "rank": 37,
+      "rank": 38,
       "server": "Paulveen",
       "count": 0
     },
     {
-      "rank": 38,
-      "server": "Sydney",
-      "count": 0
-    },
-    {
       "rank": 39,
-      "server": "Tomi",
+      "server": "Sydney",
       "count": 0
     },
     {
@@ -216,6 +216,30 @@
   ],
   "mentions": [
     {
+      "server": "Maria",
+      "count": 3,
+      "reviews": [
+        {
+          "reviewer": "Sam Maldonado",
+          "text": "Maria was amazing as always!!",
+          "date": "2026-12-03",
+          "rating": 5
+        },
+        {
+          "reviewer": "Christos Platis",
+          "text": "Maria was amazing!",
+          "date": "2026-12-03",
+          "rating": 5
+        },
+        {
+          "reviewer": "Jake Maldonado",
+          "text": "Great atmosphere and service, Maria was great!",
+          "date": "2026-12-03",
+          "rating": 5
+        }
+      ]
+    },
+    {
       "server": "Harrison",
       "count": 1,
       "reviews": [
@@ -223,6 +247,24 @@
           "reviewer": "Adrian Pinto",
           "text": "Great experience for Trivia Night on Tuesday. Harrison was amazing. He was very fun and attentive! Will definitely come back.",
           "date": "2026-12-02",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Tomi",
+      "count": 2,
+      "reviews": [
+        {
+          "reviewer": "Andy Fernando",
+          "text": "Tomi was great.",
+          "date": "2026-12-03",
+          "rating": 5
+        },
+        {
+          "reviewer": "Stephen Marasigan",
+          "text": "Tomi was really good and made our reservation felt very special! Thanks Tomi",
+          "date": "2026-12-03",
           "rating": 5
         }
       ]

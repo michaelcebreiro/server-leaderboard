@@ -1,8 +1,56 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-02T11:06:59.373Z",
-  "reviewCount": 5,
+  "fetchedAt": "2026-12-03T13:28:43.036Z",
+  "reviewCount": 11,
   "reviews": [
+    {
+      "reviewId": "6063720715509458043",
+      "reviewer": "Sam Maldonado",
+      "rating": 5,
+      "text": "Maria was amazing as always!!",
+      "reviewDate": "2026-12-03T03:19:41.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6063720675509458039",
+      "reviewer": "Christos Platis",
+      "rating": 5,
+      "text": "Maria was amazing!",
+      "reviewDate": "2026-12-03T03:18:48.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6063720655509458037",
+      "reviewer": "Jake Maldonado",
+      "rating": 5,
+      "text": "Great atmosphere and service, Maria was great!",
+      "reviewDate": "2026-12-03T03:18:43.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6063146705509400714",
+      "reviewer": "Andy Fernando",
+      "rating": 5,
+      "text": "Tomi was great.",
+      "reviewDate": "2026-12-03T01:08:14.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6063134465509399499",
+      "reviewer": "Stephen Marasigan",
+      "rating": 5,
+      "text": "Tomi was really good and made our reservation felt very special! Thanks Tomi",
+      "reviewDate": "2026-12-03T00:58:23.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6061757894509262157",
+      "reviewer": "Anonymous",
+      "rating": 4,
+      "text": "",
+      "reviewDate": "2026-12-02T14:59:51.000Z",
+      "source": "OPENTABLE"
+    },
     {
       "reviewId": "6056842405508771239",
       "reviewer": "Adrian Pinto",
