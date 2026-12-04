@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-03T13:28:43.098Z",
-  "reviewCount": 11,
-  "qualifyingReviewCount": 11,
+  "processedAt": "2026-12-04T08:21:05.025Z",
+  "reviewCount": 12,
+  "qualifyingReviewCount": 12,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -21,7 +21,7 @@
     {
       "rank": 2,
       "server": "Tomi",
-      "count": 2
+      "count": 3
     },
     {
       "rank": 3,
@@ -253,8 +253,14 @@
     },
     {
       "server": "Tomi",
-      "count": 2,
+      "count": 3,
       "reviews": [
+        {
+          "reviewer": "Angela Jennings",
+          "text": "Tomi our server was fantastic!",
+          "date": "2026-12-03",
+          "rating": 5
+        },
         {
           "reviewer": "Andy Fernando",
           "text": "Tomi was great.",
