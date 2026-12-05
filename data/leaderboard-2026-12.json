@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-05T07:50:55.476Z",
-  "reviewCount": 17,
-  "qualifyingReviewCount": 17,
+  "processedAt": "2026-12-05T16:54:32.589Z",
+  "reviewCount": 18,
+  "qualifyingReviewCount": 18,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -250,14 +250,14 @@
       "count": 2,
       "reviews": [
         {
-          "reviewer": "Grace Main",
-          "text": "Nicola was super accommodating to our food allergies tonight. She went above and beyond running up and down the stairs to double check the food was safe for my celiac friend. She was extremely personable and fun  and overall a really sweet person. I’d happily come again!",
+          "reviewer": "Justine McCloskey",
+          "text": "Nicola was incredible and helped me navigate the gluten free options on the menu with ease. I am a celiac with high sensitivity and she made sure to check all ingredients and make sure everything was prepared safely. On top of that, the food was incredible! And I was so happy to have a gluten free beer option available! Great burgers, dedicated fryer for delicious fries, overall ecstatic!",
           "date": "2026-12-05",
           "rating": 5
         },
         {
-          "reviewer": "Justine McCloskey",
-          "text": "Nicola was incredible and helped me navigate the gluten free options on the menu with ease. I am a celiac with high sensitivity and she made sure to check all ingredients and make sure everything was prepared safely. On top of that, the food was incredible! And I was so happy to have a gluten free beer option available! Great burgers, dedicated fryer for delicious fries, overall ecstatic!",
+          "reviewer": "Grace Main",
+          "text": "Nicola was super accommodating to our food allergies tonight. She went above and beyond running up and down the stairs to double check the food was safe for my celiac friend. She was extremely personable and fun  and overall a really sweet person. I’d happily come again!",
           "date": "2026-12-05",
           "rating": 5
         }

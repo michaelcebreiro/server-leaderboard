@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-05T07:50:55.412Z",
-  "reviewCount": 17,
+  "fetchedAt": "2026-12-05T16:54:32.509Z",
+  "reviewCount": 18,
   "reviews": [
     {
       "reviewId": "6071074975510191373",
@@ -17,6 +17,14 @@
       "rating": 5,
       "text": "Asia was a huge vibe",
       "reviewDate": "2026-12-05T05:02:37.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6070815245510165484",
+      "reviewer": "Justine McCloskey",
+      "rating": 5,
+      "text": "Nicola was incredible and helped me navigate the gluten free options on the menu with ease. I am a celiac with high sensitivity and she made sure to check all ingredients and make sure everything was prepared safely. On top of that, the food was incredible! And I was so happy to have a gluten free beer option available! Great burgers, dedicated fryer for delicious fries, overall ecstatic!",
+      "reviewDate": "2026-12-05T04:42:58.000Z",
       "source": "GOOGLE"
     },
     {
@@ -36,12 +44,12 @@
       "source": "GOOGLE"
     },
     {
-      "reviewId": "6070815245510165484",
-      "reviewer": "Justine McCloskey",
+      "reviewId": "6071735035510257195",
+      "reviewer": "Qendresa",
       "rating": 5,
-      "text": "Nicola was incredible and helped me navigate the gluten free options on the menu with ease. I am a celiac with high sensitivity and she made sure to check all ingredients and make sure everything was prepared safely. On top of that, the food was incredible! And I was so happy to have a gluten free beer option available! Great burgers, dedicated fryer for delicious fries, overall ecstatic!",
-      "reviewDate": "2026-12-05T01:13:43.000Z",
-      "source": "GOOGLE"
+      "text": "",
+      "reviewDate": "2026-12-04T22:41:05.000Z",
+      "source": "OPENTABLE"
     },
     {
       "reviewId": "6067800595509865231",
