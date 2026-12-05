@@ -1,8 +1,48 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-05T00:02:43.772Z",
-  "reviewCount": 12,
+  "fetchedAt": "2026-12-05T07:50:55.412Z",
+  "reviewCount": 17,
   "reviews": [
+    {
+      "reviewId": "6071074975510191373",
+      "reviewer": "Daniel Asis",
+      "rating": 5,
+      "text": "Maria made my experience the best it could be. Would return",
+      "reviewDate": "2026-12-05T06:14:39.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6071018375510185726",
+      "reviewer": "Nick Chronis",
+      "rating": 5,
+      "text": "Asia was a huge vibe",
+      "reviewDate": "2026-12-05T05:02:37.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6070883345510172257",
+      "reviewer": "Kathleen Mukhtarian",
+      "rating": 5,
+      "text": "Our server Aisia was wonderful. The food and service were outstanding.",
+      "reviewDate": "2026-12-05T02:42:18.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "5371920175440509229",
+      "reviewer": "Grace Main",
+      "rating": 5,
+      "text": "Nicola was super accommodating to our food allergies tonight. She went above and beyond running up and down the stairs to double check the food was safe for my celiac friend. She was extremely personable and fun  and overall a really sweet person. I’d happily come again!",
+      "reviewDate": "2026-12-05T01:13:58.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6070815245510165484",
+      "reviewer": "Justine McCloskey",
+      "rating": 5,
+      "text": "Nicola was incredible and helped me navigate the gluten free options on the menu with ease. I am a celiac with high sensitivity and she made sure to check all ingredients and make sure everything was prepared safely. On top of that, the food was incredible! And I was so happy to have a gluten free beer option available! Great burgers, dedicated fryer for delicious fries, overall ecstatic!",
+      "reviewDate": "2026-12-05T01:13:43.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6067800595509865231",
       "reviewer": "Angela Jennings",

@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-05T00:02:43.836Z",
-  "reviewCount": 12,
-  "qualifyingReviewCount": 12,
+  "processedAt": "2026-12-05T07:50:55.476Z",
+  "reviewCount": 17,
+  "qualifyingReviewCount": 17,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -16,7 +16,7 @@
     {
       "rank": 1,
       "server": "Maria",
-      "count": 3
+      "count": 4
     },
     {
       "rank": 2,
@@ -25,172 +25,172 @@
     },
     {
       "rank": 3,
+      "server": "Aisia",
+      "count": 2
+    },
+    {
+      "rank": 4,
+      "server": "Nicola",
+      "count": 2
+    },
+    {
+      "rank": 5,
       "server": "Harrison",
       "count": 1
     },
     {
-      "rank": 4,
+      "rank": 6,
       "server": "Will",
       "count": 1
     },
     {
-      "rank": 5,
-      "server": "Aisia",
-      "count": 0
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "server": "Akiko",
       "count": 0
     },
     {
-      "rank": 7,
+      "rank": 8,
       "server": "Alessia",
       "count": 0
     },
     {
-      "rank": 8,
+      "rank": 9,
       "server": "Alex",
       "count": 0
     },
     {
-      "rank": 9,
+      "rank": 10,
       "server": "Annabel",
       "count": 0
     },
     {
-      "rank": 10,
+      "rank": 11,
       "server": "Ashley",
       "count": 0
     },
     {
-      "rank": 11,
+      "rank": 12,
       "server": "attitude",
       "count": 0
     },
     {
-      "rank": 12,
+      "rank": 13,
       "server": "Blake",
       "count": 0
     },
     {
-      "rank": 13,
+      "rank": 14,
       "server": "Brooke",
       "count": 0
     },
     {
-      "rank": 14,
+      "rank": 15,
       "server": "Carolina",
       "count": 0
     },
     {
-      "rank": 15,
+      "rank": 16,
       "server": "Christina",
       "count": 0
     },
     {
-      "rank": 16,
+      "rank": 17,
       "server": "Colleen",
       "count": 0
     },
     {
-      "rank": 17,
+      "rank": 18,
       "server": "Danielle",
       "count": 0
     },
     {
-      "rank": 18,
+      "rank": 19,
       "server": "Derka",
       "count": 0
     },
     {
-      "rank": 19,
+      "rank": 20,
       "server": "Elaiza",
       "count": 0
     },
     {
-      "rank": 20,
+      "rank": 21,
       "server": "Eli",
       "count": 0
     },
     {
-      "rank": 21,
+      "rank": 22,
       "server": "Ewan",
       "count": 0
     },
     {
-      "rank": 22,
+      "rank": 23,
       "server": "Jackie G",
       "count": 0
     },
     {
-      "rank": 23,
+      "rank": 24,
       "server": "Jackie N",
       "count": 0
     },
     {
-      "rank": 24,
+      "rank": 25,
       "server": "Kaitlyn M",
       "count": 0
     },
     {
-      "rank": 25,
+      "rank": 26,
       "server": "Kaitlyn S",
       "count": 0
     },
     {
-      "rank": 26,
+      "rank": 27,
       "server": "Kalypsa",
       "count": 0
     },
     {
-      "rank": 27,
+      "rank": 28,
       "server": "Karina",
       "count": 0
     },
     {
-      "rank": 28,
+      "rank": 29,
       "server": "Kayla",
       "count": 0
     },
     {
-      "rank": 29,
+      "rank": 30,
       "server": "Mackenzie",
       "count": 0
     },
     {
-      "rank": 30,
+      "rank": 31,
       "server": "Maggie",
       "count": 0
     },
     {
-      "rank": 31,
+      "rank": 32,
       "server": "Matteo",
       "count": 0
     },
     {
-      "rank": 32,
+      "rank": 33,
       "server": "Matthew",
       "count": 0
     },
     {
-      "rank": 33,
+      "rank": 34,
       "server": "Meklit",
       "count": 0
     },
     {
-      "rank": 34,
+      "rank": 35,
       "server": "Michael",
       "count": 0
     },
     {
-      "rank": 35,
-      "server": "Nicky",
-      "count": 0
-    },
-    {
       "rank": 36,
-      "server": "Nicola",
+      "server": "Nicky",
       "count": 0
     },
     {
@@ -217,8 +217,14 @@
   "mentions": [
     {
       "server": "Maria",
-      "count": 3,
+      "count": 4,
       "reviews": [
+        {
+          "reviewer": "Daniel Asis",
+          "text": "Maria made my experience the best it could be. Would return",
+          "date": "2026-12-05",
+          "rating": 5
+        },
         {
           "reviewer": "Sam Maldonado",
           "text": "Maria was amazing as always!!",
@@ -240,6 +246,24 @@
       ]
     },
     {
+      "server": "Nicola",
+      "count": 2,
+      "reviews": [
+        {
+          "reviewer": "Grace Main",
+          "text": "Nicola was super accommodating to our food allergies tonight. She went above and beyond running up and down the stairs to double check the food was safe for my celiac friend. She was extremely personable and fun  and overall a really sweet person. I’d happily come again!",
+          "date": "2026-12-05",
+          "rating": 5
+        },
+        {
+          "reviewer": "Justine McCloskey",
+          "text": "Nicola was incredible and helped me navigate the gluten free options on the menu with ease. I am a celiac with high sensitivity and she made sure to check all ingredients and make sure everything was prepared safely. On top of that, the food was incredible! And I was so happy to have a gluten free beer option available! Great burgers, dedicated fryer for delicious fries, overall ecstatic!",
+          "date": "2026-12-05",
+          "rating": 5
+        }
+      ]
+    },
+    {
       "server": "Harrison",
       "count": 1,
       "reviews": [
@@ -247,6 +271,24 @@
           "reviewer": "Adrian Pinto",
           "text": "Great experience for Trivia Night on Tuesday. Harrison was amazing. He was very fun and attentive! Will definitely come back.",
           "date": "2026-12-02",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Aisia",
+      "count": 2,
+      "reviews": [
+        {
+          "reviewer": "Nick Chronis",
+          "text": "Asia was a huge vibe",
+          "date": "2026-12-05",
+          "rating": 5
+        },
+        {
+          "reviewer": "Kathleen Mukhtarian",
+          "text": "Our server Aisia was wonderful. The food and service were outstanding.",
+          "date": "2026-12-05",
           "rating": 5
         }
       ]
