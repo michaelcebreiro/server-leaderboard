@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-06T13:02:34.334Z",
-  "reviewCount": 25,
-  "qualifyingReviewCount": 25,
+  "processedAt": "2026-12-06T21:18:10.896Z",
+  "reviewCount": 26,
+  "qualifyingReviewCount": 26,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -30,62 +30,62 @@
     },
     {
       "rank": 4,
+      "server": "Will",
+      "count": 3
+    },
+    {
+      "rank": 5,
       "server": "Nicola",
       "count": 2
     },
     {
-      "rank": 5,
-      "server": "Will",
-      "count": 2
-    },
-    {
       "rank": 6,
-      "server": "Harrison",
+      "server": "Brooke",
       "count": 1
     },
     {
       "rank": 7,
-      "server": "Matthew",
+      "server": "Harrison",
       "count": 1
     },
     {
       "rank": 8,
+      "server": "Matthew",
+      "count": 1
+    },
+    {
+      "rank": 9,
       "server": "Akiko",
       "count": 0
     },
     {
-      "rank": 9,
+      "rank": 10,
       "server": "Alessia",
       "count": 0
     },
     {
-      "rank": 10,
+      "rank": 11,
       "server": "Alex",
       "count": 0
     },
     {
-      "rank": 11,
+      "rank": 12,
       "server": "Annabel",
       "count": 0
     },
     {
-      "rank": 12,
+      "rank": 13,
       "server": "Ashley",
       "count": 0
     },
     {
-      "rank": 13,
+      "rank": 14,
       "server": "attitude",
       "count": 0
     },
     {
-      "rank": 14,
-      "server": "Blake",
-      "count": 0
-    },
-    {
       "rank": 15,
-      "server": "Brooke",
+      "server": "Blake",
       "count": 0
     },
     {
@@ -282,6 +282,18 @@
       ]
     },
     {
+      "server": "Brooke",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Ryan",
+          "text": "Delicious food and great service from Brooke! Really enjoyed our brunch and will definitely be back",
+          "date": "2026-12-06",
+          "rating": 4
+        }
+      ]
+    },
+    {
       "server": "Harrison",
       "count": 1,
       "reviews": [
@@ -355,8 +367,14 @@
     },
     {
       "server": "Will",
-      "count": 2,
+      "count": 3,
       "reviews": [
+        {
+          "reviewer": "Ryan",
+          "text": "Delicious food and great service from Brooke! Really enjoyed our brunch and will definitely be back",
+          "date": "2026-12-06",
+          "rating": 4
+        },
         {
           "reviewer": "Keziah K",
           "text": "Maria was a fantastic server. She was super friendly and knowledgeable about the menu and provided recommendations. Will definitely be back :)",

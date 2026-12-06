@@ -1,8 +1,16 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-06T13:02:34.156Z",
-  "reviewCount": 25,
+  "fetchedAt": "2026-12-06T21:18:10.827Z",
+  "reviewCount": 26,
   "reviews": [
+    {
+      "reviewId": "6075700094510653102",
+      "reviewer": "Ryan",
+      "rating": 4,
+      "text": "Delicious food and great service from Brooke! Really enjoyed our brunch and will definitely be back",
+      "reviewDate": "2026-12-06T19:51:26.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6073544125510437743",
       "reviewer": "Keziah K",
