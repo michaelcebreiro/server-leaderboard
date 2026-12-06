@@ -1,8 +1,24 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-05T22:57:52.526Z",
-  "reviewCount": 20,
+  "fetchedAt": "2026-12-06T03:49:54.690Z",
+  "reviewCount": 22,
   "reviews": [
+    {
+      "reviewId": "6073457155510429083",
+      "reviewer": "A Davi",
+      "rating": 5,
+      "text": "Best service",
+      "reviewDate": "2026-12-06T02:02:29.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6073395005510422881",
+      "reviewer": "Steven Martin",
+      "rating": 5,
+      "text": "Aisia was awesome. Terrific server.",
+      "reviewDate": "2026-12-06T01:09:53.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6071999945510283583",
       "reviewer": "Matthew Freeman",
