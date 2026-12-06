@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-06T03:49:54.769Z",
-  "reviewCount": 22,
-  "qualifyingReviewCount": 22,
+  "processedAt": "2026-12-06T13:02:34.334Z",
+  "reviewCount": 25,
+  "qualifyingReviewCount": 25,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -16,7 +16,7 @@
     {
       "rank": 1,
       "server": "Maria",
-      "count": 4
+      "count": 7
     },
     {
       "rank": 2,
@@ -35,17 +35,17 @@
     },
     {
       "rank": 5,
+      "server": "Will",
+      "count": 2
+    },
+    {
+      "rank": 6,
       "server": "Harrison",
       "count": 1
     },
     {
-      "rank": 6,
-      "server": "Matthew",
-      "count": 1
-    },
-    {
       "rank": 7,
-      "server": "Will",
+      "server": "Matthew",
       "count": 1
     },
     {
@@ -217,8 +217,26 @@
   "mentions": [
     {
       "server": "Maria",
-      "count": 4,
+      "count": 7,
       "reviews": [
+        {
+          "reviewer": "Keziah K",
+          "text": "Maria was a fantastic server. She was super friendly and knowledgeable about the menu and provided recommendations. Will definitely be back :)",
+          "date": "2026-12-06",
+          "rating": 5
+        },
+        {
+          "reviewer": "Brittany McLeod",
+          "text": "Maria was really great! Made sure we had everything we needed. Thank you!",
+          "date": "2026-12-06",
+          "rating": 4
+        },
+        {
+          "reviewer": "Teddy Vihant",
+          "text": "Maria was amazing!!!!",
+          "date": "2026-12-06",
+          "rating": 5
+        },
         {
           "reviewer": "Daniel Asis",
           "text": "Maria made my experience the best it could be. Would return",
@@ -337,8 +355,14 @@
     },
     {
       "server": "Will",
-      "count": 1,
+      "count": 2,
       "reviews": [
+        {
+          "reviewer": "Keziah K",
+          "text": "Maria was a fantastic server. She was super friendly and knowledgeable about the menu and provided recommendations. Will definitely be back :)",
+          "date": "2026-12-06",
+          "rating": 5
+        },
         {
           "reviewer": "Adrian Pinto",
           "text": "Great experience for Trivia Night on Tuesday. Harrison was amazing. He was very fun and attentive! Will definitely come back.",

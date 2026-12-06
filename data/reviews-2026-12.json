@@ -1,8 +1,32 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-06T03:49:54.690Z",
-  "reviewCount": 22,
+  "fetchedAt": "2026-12-06T13:02:34.156Z",
+  "reviewCount": 25,
   "reviews": [
+    {
+      "reviewId": "6073544125510437743",
+      "reviewer": "Keziah K",
+      "rating": 5,
+      "text": "Maria was a fantastic server. She was super friendly and knowledgeable about the menu and provided recommendations. Will definitely be back :)",
+      "reviewDate": "2026-12-06T04:08:41.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6073544134510437744",
+      "reviewer": "Brittany McLeod",
+      "rating": 4,
+      "text": "Maria was really great! Made sure we had everything we needed. Thank you!",
+      "reviewDate": "2026-12-06T04:07:40.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6073534895510436833",
+      "reviewer": "Teddy Vihant",
+      "rating": 5,
+      "text": "Maria was amazing!!!!",
+      "reviewDate": "2026-12-06T03:41:52.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6073457155510429083",
       "reviewer": "A Davi",
