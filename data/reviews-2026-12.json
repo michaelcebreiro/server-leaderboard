@@ -1,8 +1,32 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-06T21:18:10.827Z",
-  "reviewCount": 26,
+  "fetchedAt": "2026-12-07T02:46:42.553Z",
+  "reviewCount": 29,
   "reviews": [
+    {
+      "reviewId": "6075935825510676585",
+      "reviewer": "Filip Imbrogno",
+      "rating": 5,
+      "text": "Michael and Christina were fantastic and the banana cream pie was phenomenal. Would come back anytime.",
+      "reviewDate": "2026-12-06T23:48:15.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "5327628075436101318",
+      "reviewer": "Kurt K",
+      "rating": 5,
+      "text": "Tomi was amazing, attentive and provided excellent customer service. We'll be back!",
+      "reviewDate": "2026-12-06T22:43:49.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6075813304510664396",
+      "reviewer": "Vincent H.",
+      "rating": 4,
+      "text": "",
+      "reviewDate": "2026-12-06T21:14:33.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6075700094510653102",
       "reviewer": "Ryan",

@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-06T21:18:10.896Z",
-  "reviewCount": 26,
-  "qualifyingReviewCount": 26,
+  "processedAt": "2026-12-07T02:46:42.613Z",
+  "reviewCount": 29,
+  "qualifyingReviewCount": 29,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -20,12 +20,12 @@
     },
     {
       "rank": 2,
-      "server": "Aisia",
-      "count": 3
+      "server": "Tomi",
+      "count": 4
     },
     {
       "rank": 3,
-      "server": "Tomi",
+      "server": "Aisia",
       "count": 3
     },
     {
@@ -45,147 +45,147 @@
     },
     {
       "rank": 7,
-      "server": "Harrison",
+      "server": "Christina",
       "count": 1
     },
     {
       "rank": 8,
-      "server": "Matthew",
+      "server": "Harrison",
       "count": 1
     },
     {
       "rank": 9,
+      "server": "Matthew",
+      "count": 1
+    },
+    {
+      "rank": 10,
+      "server": "Michael",
+      "count": 1
+    },
+    {
+      "rank": 11,
       "server": "Akiko",
       "count": 0
     },
     {
-      "rank": 10,
+      "rank": 12,
       "server": "Alessia",
       "count": 0
     },
     {
-      "rank": 11,
+      "rank": 13,
       "server": "Alex",
       "count": 0
     },
     {
-      "rank": 12,
+      "rank": 14,
       "server": "Annabel",
       "count": 0
     },
     {
-      "rank": 13,
+      "rank": 15,
       "server": "Ashley",
       "count": 0
     },
     {
-      "rank": 14,
+      "rank": 16,
       "server": "attitude",
       "count": 0
     },
     {
-      "rank": 15,
+      "rank": 17,
       "server": "Blake",
       "count": 0
     },
     {
-      "rank": 16,
+      "rank": 18,
       "server": "Carolina",
       "count": 0
     },
     {
-      "rank": 17,
-      "server": "Christina",
-      "count": 0
-    },
-    {
-      "rank": 18,
+      "rank": 19,
       "server": "Colleen",
       "count": 0
     },
     {
-      "rank": 19,
+      "rank": 20,
       "server": "Danielle",
       "count": 0
     },
     {
-      "rank": 20,
+      "rank": 21,
       "server": "Derka",
       "count": 0
     },
     {
-      "rank": 21,
+      "rank": 22,
       "server": "Elaiza",
       "count": 0
     },
     {
-      "rank": 22,
+      "rank": 23,
       "server": "Eli",
       "count": 0
     },
     {
-      "rank": 23,
+      "rank": 24,
       "server": "Ewan",
       "count": 0
     },
     {
-      "rank": 24,
+      "rank": 25,
       "server": "Jackie G",
       "count": 0
     },
     {
-      "rank": 25,
+      "rank": 26,
       "server": "Jackie N",
       "count": 0
     },
     {
-      "rank": 26,
+      "rank": 27,
       "server": "Kaitlyn M",
       "count": 0
     },
     {
-      "rank": 27,
+      "rank": 28,
       "server": "Kaitlyn S",
       "count": 0
     },
     {
-      "rank": 28,
+      "rank": 29,
       "server": "Kalypsa",
       "count": 0
     },
     {
-      "rank": 29,
+      "rank": 30,
       "server": "Karina",
       "count": 0
     },
     {
-      "rank": 30,
+      "rank": 31,
       "server": "Kayla",
       "count": 0
     },
     {
-      "rank": 31,
+      "rank": 32,
       "server": "Mackenzie",
       "count": 0
     },
     {
-      "rank": 32,
+      "rank": 33,
       "server": "Maggie",
       "count": 0
     },
     {
-      "rank": 33,
+      "rank": 34,
       "server": "Matteo",
       "count": 0
     },
     {
-      "rank": 34,
-      "server": "Meklit",
-      "count": 0
-    },
-    {
       "rank": 35,
-      "server": "Michael",
+      "server": "Meklit",
       "count": 0
     },
     {
@@ -215,6 +215,18 @@
     }
   ],
   "mentions": [
+    {
+      "server": "Christina",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Filip Imbrogno",
+          "text": "Michael and Christina were fantastic and the banana cream pie was phenomenal. Would come back anytime.",
+          "date": "2026-12-06",
+          "rating": 5
+        }
+      ]
+    },
     {
       "server": "Maria",
       "count": 7,
@@ -342,9 +354,27 @@
       ]
     },
     {
-      "server": "Tomi",
-      "count": 3,
+      "server": "Michael",
+      "count": 1,
       "reviews": [
+        {
+          "reviewer": "Filip Imbrogno",
+          "text": "Michael and Christina were fantastic and the banana cream pie was phenomenal. Would come back anytime.",
+          "date": "2026-12-06",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Tomi",
+      "count": 4,
+      "reviews": [
+        {
+          "reviewer": "Kurt K",
+          "text": "Tomi was amazing, attentive and provided excellent customer service. We'll be back!",
+          "date": "2026-12-06",
+          "rating": 5
+        },
         {
           "reviewer": "Angela Jennings",
           "text": "Tomi our server was fantastic!",
