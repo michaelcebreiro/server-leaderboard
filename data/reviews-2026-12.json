@@ -1,8 +1,40 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-08T02:50:47.957Z",
-  "reviewCount": 31,
+  "fetchedAt": "2026-12-08T14:03:16.174Z",
+  "reviewCount": 35,
   "reviews": [
+    {
+      "reviewId": "6078554075510937554",
+      "reviewer": "Matt Irvine",
+      "rating": 5,
+      "text": "Had a great Monday night with Kristina as our server, will be back in her section on Monday nights!",
+      "reviewDate": "2026-12-08T04:38:47.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6011956895504300964",
+      "reviewer": "Andrew Doane",
+      "rating": 5,
+      "text": "I had a wonderful time at the local. Kristina was an incredible server.",
+      "reviewDate": "2026-12-08T04:38:01.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6078553985510937545",
+      "reviewer": "Aron Brooks",
+      "rating": 5,
+      "text": "Christina was the best server!",
+      "reviewDate": "2026-12-08T04:38:01.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6078780995510960174",
+      "reviewer": "Marie",
+      "rating": 5,
+      "text": "Krystal was our server, and she was amazing! She was so friendly and easy to chat with, and she made us feel welcome right away. We’d happily come back and ask to sit in her section again. Thanks for taking such great care of us, Krystal!",
+      "reviewDate": "2026-12-07T17:55:11.000Z",
+      "source": "OPENTABLE"
+    },
     {
       "reviewId": "6076922735510775052",
       "reviewer": "TOCOPaulG",
