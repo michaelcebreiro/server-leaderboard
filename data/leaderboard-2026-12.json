@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-07T12:54:27.346Z",
-  "reviewCount": 30,
-  "qualifyingReviewCount": 30,
+  "processedAt": "2026-12-08T02:50:48.157Z",
+  "reviewCount": 31,
+  "qualifyingReviewCount": 31,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -65,151 +65,161 @@
     },
     {
       "rank": 11,
-      "server": "Akiko",
+      "server": "Addy",
       "count": 0
     },
     {
       "rank": 12,
-      "server": "Alessia",
+      "server": "Akiko",
       "count": 0
     },
     {
       "rank": 13,
-      "server": "Alex",
+      "server": "Alessia",
       "count": 0
     },
     {
       "rank": 14,
-      "server": "Annabel",
+      "server": "Alex",
       "count": 0
     },
     {
       "rank": 15,
-      "server": "Ashley",
+      "server": "Annabel",
       "count": 0
     },
     {
       "rank": 16,
-      "server": "attitude",
+      "server": "Ashley",
       "count": 0
     },
     {
       "rank": 17,
-      "server": "Blake",
+      "server": "attitude",
       "count": 0
     },
     {
       "rank": 18,
-      "server": "Carolina",
+      "server": "Blake",
       "count": 0
     },
     {
       "rank": 19,
-      "server": "Colleen",
+      "server": "Carolina",
       "count": 0
     },
     {
       "rank": 20,
-      "server": "Danielle",
+      "server": "Colleen",
       "count": 0
     },
     {
       "rank": 21,
-      "server": "Derka",
+      "server": "Danielle",
       "count": 0
     },
     {
       "rank": 22,
-      "server": "Elaiza",
+      "server": "Derka",
       "count": 0
     },
     {
       "rank": 23,
-      "server": "Eli",
+      "server": "Elaiza",
       "count": 0
     },
     {
       "rank": 24,
-      "server": "Ewan",
+      "server": "Eli",
       "count": 0
     },
     {
       "rank": 25,
-      "server": "Jackie G",
+      "server": "Ewan",
       "count": 0
     },
     {
       "rank": 26,
-      "server": "Jackie N",
+      "server": "Jackie G",
       "count": 0
     },
     {
       "rank": 27,
-      "server": "Kaitlyn M",
+      "server": "Jackie N",
       "count": 0
     },
     {
       "rank": 28,
-      "server": "Kaitlyn S",
+      "server": "Kaitlyn M",
       "count": 0
     },
     {
       "rank": 29,
-      "server": "Kalypsa",
+      "server": "Kaitlyn S",
       "count": 0
     },
     {
       "rank": 30,
-      "server": "Karina",
+      "server": "Kalypsa",
       "count": 0
     },
     {
       "rank": 31,
-      "server": "Kayla",
+      "server": "Karina",
       "count": 0
     },
     {
       "rank": 32,
-      "server": "Mackenzie",
+      "server": "Kayla",
       "count": 0
     },
     {
       "rank": 33,
-      "server": "Maggie",
+      "server": "Krystal",
       "count": 0
     },
     {
       "rank": 34,
-      "server": "Matteo",
+      "server": "Mackenzie",
       "count": 0
     },
     {
       "rank": 35,
-      "server": "Meklit",
+      "server": "Maggie",
       "count": 0
     },
     {
       "rank": 36,
-      "server": "Nicky",
+      "server": "Matteo",
       "count": 0
     },
     {
       "rank": 37,
-      "server": "Nina",
+      "server": "Meklit",
       "count": 0
     },
     {
       "rank": 38,
-      "server": "Paulveen",
+      "server": "Nicky",
       "count": 0
     },
     {
       "rank": 39,
-      "server": "Sydney",
+      "server": "Nina",
       "count": 0
     },
     {
       "rank": 40,
+      "server": "Paulveen",
+      "count": 0
+    },
+    {
+      "rank": 41,
+      "server": "Sydney",
+      "count": 0
+    },
+    {
+      "rank": 42,
       "server": "Zivko",
       "count": 0
     }

@@ -1,8 +1,16 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-07T12:54:27.275Z",
-  "reviewCount": 30,
+  "fetchedAt": "2026-12-08T02:50:47.957Z",
+  "reviewCount": 31,
   "reviews": [
+    {
+      "reviewId": "6076922735510775052",
+      "reviewer": "TOCOPaulG",
+      "rating": 5,
+      "text": "Alisha a rock star, handled our group of 8 hungry people fresh from the Santa Shuffle fundraiser walk/run earlier that morning….and she managed to accomodate the off menu request see photo for details!  Thank’s as always to the Local team/staff, you’re the reason we always return.",
+      "reviewDate": "2026-12-07T16:24:48.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6076223754510705323",
       "reviewer": "Sandy Kellerman",
