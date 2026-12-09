@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-09T00:43:16.951Z",
-  "reviewCount": 38,
-  "qualifyingReviewCount": 38,
+  "processedAt": "2026-12-09T12:01:46.577Z",
+  "reviewCount": 46,
+  "qualifyingReviewCount": 46,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -15,22 +15,22 @@
   "standings": [
     {
       "rank": 1,
+      "server": "Will",
+      "count": 10
+    },
+    {
+      "rank": 2,
       "server": "Maria",
       "count": 7
     },
     {
-      "rank": 2,
+      "rank": 3,
       "server": "Christina",
       "count": 4
     },
     {
-      "rank": 3,
-      "server": "Tomi",
-      "count": 4
-    },
-    {
       "rank": 4,
-      "server": "Will",
+      "server": "Tomi",
       "count": 4
     },
     {
@@ -333,7 +333,7 @@
         },
         {
           "reviewer": "Mari Souza",
-          "text": "Brooke was the one did amazing service!\nShe deserves a raise",
+          "text": "Brooke was the one did amazing service!\nShe deserves a raise ☺️",
           "date": "2026-12-08",
           "rating": 5
         },
@@ -443,8 +443,44 @@
     },
     {
       "server": "Will",
-      "count": 4,
+      "count": 10,
       "reviews": [
+        {
+          "reviewer": "Avery Clute",
+          "text": "Came for Trivia and had Will as our server. He was so friendly and attentive.",
+          "date": "2026-12-09",
+          "rating": 5
+        },
+        {
+          "reviewer": "Katelyn Rossos",
+          "text": "Will was the best!!!",
+          "date": "2026-12-09",
+          "rating": 5
+        },
+        {
+          "reviewer": "Tasha Cory",
+          "text": "Will was great!",
+          "date": "2026-12-09",
+          "rating": 5
+        },
+        {
+          "reviewer": "Robin Graham",
+          "text": "Will was so awesome! We came for trivia and it was hard!",
+          "date": "2026-12-09",
+          "rating": 5
+        },
+        {
+          "reviewer": "Chloe Ransom",
+          "text": "Will was so nice!!",
+          "date": "2026-12-09",
+          "rating": 5
+        },
+        {
+          "reviewer": "mark trenholm",
+          "text": "We’re served by Will tonight.  He was so helpful with the kids and trivia.",
+          "date": "2026-12-09",
+          "rating": 5
+        },
         {
           "reviewer": "Matt Irvine",
           "text": "Had a great Monday night with Kristina as our server, will be back in her section on Monday nights!",

@@ -1,8 +1,64 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-09T00:43:16.894Z",
-  "reviewCount": 38,
+  "fetchedAt": "2026-12-09T12:01:46.492Z",
+  "reviewCount": 46,
   "reviews": [
+    {
+      "reviewId": "6081777194511258852",
+      "reviewer": "Jeron",
+      "rating": 4,
+      "text": "",
+      "reviewDate": "2026-12-09T06:24:26.000Z",
+      "source": "OPENTABLE"
+    },
+    {
+      "reviewId": "6080878625511169109",
+      "reviewer": "Avery Clute",
+      "rating": 5,
+      "text": "Came for Trivia and had Will as our server. He was so friendly and attentive.",
+      "reviewDate": "2026-12-09T02:07:33.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6080877365511168983",
+      "reviewer": "Katelyn Rossos",
+      "rating": 5,
+      "text": "Will was the best!!!",
+      "reviewDate": "2026-12-09T02:05:33.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6080875515511168799",
+      "reviewer": "Tasha Cory",
+      "rating": 5,
+      "text": "Will was great!",
+      "reviewDate": "2026-12-09T02:05:15.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6080877385511168985",
+      "reviewer": "Robin Graham",
+      "rating": 5,
+      "text": "Will was so awesome! We came for trivia and it was hard!",
+      "reviewDate": "2026-12-09T02:05:15.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6080877305511168977",
+      "reviewer": "Chloe Ransom",
+      "rating": 5,
+      "text": "Will was so nice!!",
+      "reviewDate": "2026-12-09T02:04:42.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6080816145511162925",
+      "reviewer": "mark trenholm",
+      "rating": 5,
+      "text": "We’re served by Will tonight.  He was so helpful with the kids and trivia.",
+      "reviewDate": "2026-12-09T00:58:22.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6080576975511139135",
       "reviewer": "Irina Marukhnyak",
@@ -10,6 +66,14 @@
       "text": "Have been here a few times and today Dec 8/26, wonderful service by Harrison. Attentive, friendly, patient and very helpful.  A great vibe and atmosphere a must try.  Super yummy shrimp dumpling and deluxe burger. Highly recommended, we shall be back soon. Thanks so much",
       "reviewDate": "2026-12-08T23:23:56.000Z",
       "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6081777205511258853",
+      "reviewer": "Maurice",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-12-08T21:32:06.000Z",
+      "source": "OPENTABLE"
     },
     {
       "reviewId": "6080042185511085904",
@@ -23,7 +87,7 @@
       "reviewId": "6079741155511055842",
       "reviewer": "Mari Souza",
       "rating": 5,
-      "text": "Brooke was the one did amazing service!\nShe deserves a raise",
+      "text": "Brooke was the one did amazing service!\nShe deserves a raise ☺️",
       "reviewDate": "2026-12-08T18:46:42.000Z",
       "source": "GOOGLE"
     },
