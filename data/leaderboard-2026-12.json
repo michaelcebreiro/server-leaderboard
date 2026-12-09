@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-08T14:03:16.243Z",
-  "reviewCount": 35,
-  "qualifyingReviewCount": 35,
+  "processedAt": "2026-12-09T00:43:16.951Z",
+  "reviewCount": 38,
+  "qualifyingReviewCount": 38,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -20,38 +20,38 @@
     },
     {
       "rank": 2,
-      "server": "Tomi",
+      "server": "Christina",
       "count": 4
     },
     {
       "rank": 3,
-      "server": "Will",
+      "server": "Tomi",
       "count": 4
     },
     {
       "rank": 4,
+      "server": "Will",
+      "count": 4
+    },
+    {
+      "rank": 5,
       "server": "Aisia",
       "count": 3
     },
     {
-      "rank": 5,
-      "server": "Christina",
-      "count": 2
-    },
-    {
       "rank": 6,
-      "server": "Nicola",
-      "count": 2
+      "server": "Brooke",
+      "count": 3
     },
     {
       "rank": 7,
-      "server": "Brooke",
-      "count": 1
+      "server": "Harrison",
+      "count": 2
     },
     {
       "rank": 8,
-      "server": "Harrison",
-      "count": 1
+      "server": "Nicola",
+      "count": 2
     },
     {
       "rank": 9,
@@ -227,8 +227,20 @@
   "mentions": [
     {
       "server": "Christina",
-      "count": 2,
+      "count": 4,
       "reviews": [
+        {
+          "reviewer": "Matt Irvine",
+          "text": "Had a great Monday night with Kristina as our server, will be back in her section on Monday nights!",
+          "date": "2026-12-08",
+          "rating": 5
+        },
+        {
+          "reviewer": "Andrew Doane",
+          "text": "I had a wonderful time at the local. Kristina was an incredible server.",
+          "date": "2026-12-08",
+          "rating": 5
+        },
         {
           "reviewer": "Aron Brooks",
           "text": "Christina was the best server!",
@@ -311,8 +323,20 @@
     },
     {
       "server": "Brooke",
-      "count": 1,
+      "count": 3,
       "reviews": [
+        {
+          "reviewer": "Andrzej Jasinski",
+          "text": "Brooke was amazing with her service and hospitality!",
+          "date": "2026-12-08",
+          "rating": 5
+        },
+        {
+          "reviewer": "Mari Souza",
+          "text": "Brooke was the one did amazing service!\nShe deserves a raise",
+          "date": "2026-12-08",
+          "rating": 5
+        },
         {
           "reviewer": "Ryan",
           "text": "Delicious food and great service from Brooke! Really enjoyed our brunch and will definitely be back",
@@ -323,8 +347,14 @@
     },
     {
       "server": "Harrison",
-      "count": 1,
+      "count": 2,
       "reviews": [
+        {
+          "reviewer": "Irina Marukhnyak",
+          "text": "Have been here a few times and today Dec 8/26, wonderful service by Harrison. Attentive, friendly, patient and very helpful.  A great vibe and atmosphere a must try.  Super yummy shrimp dumpling and deluxe burger. Highly recommended, we shall be back soon. Thanks so much",
+          "date": "2026-12-08",
+          "rating": 5
+        },
         {
           "reviewer": "Adrian Pinto",
           "text": "Great experience for Trivia Night on Tuesday. Harrison was amazing. He was very fun and attentive! Will definitely come back.",

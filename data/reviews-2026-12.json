@@ -1,8 +1,32 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-08T14:03:16.174Z",
-  "reviewCount": 35,
+  "fetchedAt": "2026-12-09T00:43:16.894Z",
+  "reviewCount": 38,
   "reviews": [
+    {
+      "reviewId": "6080576975511139135",
+      "reviewer": "Irina Marukhnyak",
+      "rating": 5,
+      "text": "Have been here a few times and today Dec 8/26, wonderful service by Harrison. Attentive, friendly, patient and very helpful.  A great vibe and atmosphere a must try.  Super yummy shrimp dumpling and deluxe burger. Highly recommended, we shall be back soon. Thanks so much",
+      "reviewDate": "2026-12-08T23:23:56.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6080042185511085904",
+      "reviewer": "Andrzej Jasinski",
+      "rating": 5,
+      "text": "Brooke was amazing with her service and hospitality!",
+      "reviewDate": "2026-12-08T19:33:24.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6079741155511055842",
+      "reviewer": "Mari Souza",
+      "rating": 5,
+      "text": "Brooke was the one did amazing service!\nShe deserves a raise",
+      "reviewDate": "2026-12-08T18:46:42.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6078554075510937554",
       "reviewer": "Matt Irvine",
