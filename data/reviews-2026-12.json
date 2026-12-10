@@ -1,8 +1,24 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-09T12:01:46.492Z",
-  "reviewCount": 46,
+  "fetchedAt": "2026-12-10T03:06:21.032Z",
+  "reviewCount": 48,
   "reviews": [
+    {
+      "reviewId": "6083618455511442112",
+      "reviewer": "Andres Serrano",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-12-10T01:24:09.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6082159165511296984",
+      "reviewer": "Kemal Yüce",
+      "rating": 5,
+      "text": "Amazing burgers, great atmosphere!",
+      "reviewDate": "2026-12-09T13:47:41.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6081777194511258852",
       "reviewer": "Jeron",
