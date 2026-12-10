@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-10T03:06:21.032Z",
-  "reviewCount": 48,
+  "fetchedAt": "2026-12-10T18:17:48.215Z",
+  "reviewCount": 50,
   "reviews": [
     {
       "reviewId": "6083618455511442112",
@@ -10,6 +10,22 @@
       "text": "",
       "reviewDate": "2026-12-10T01:24:09.000Z",
       "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6083915395511471660",
+      "reviewer": "Sherry",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-12-09T21:16:41.000Z",
+      "source": "OPENTABLE"
+    },
+    {
+      "reviewId": "6083915405511471661",
+      "reviewer": "Qendresa",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-12-09T18:23:56.000Z",
+      "source": "OPENTABLE"
     },
     {
       "reviewId": "6082159165511296984",
