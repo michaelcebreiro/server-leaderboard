@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-10T18:17:48.289Z",
-  "reviewCount": 50,
-  "qualifyingReviewCount": 50,
+  "processedAt": "2026-12-11T09:21:27.622Z",
+  "reviewCount": 51,
+  "qualifyingReviewCount": 51,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -25,12 +25,12 @@
     },
     {
       "rank": 3,
-      "server": "Christina",
-      "count": 4
+      "server": "Tomi",
+      "count": 5
     },
     {
       "rank": 4,
-      "server": "Tomi",
+      "server": "Christina",
       "count": 4
     },
     {
@@ -413,8 +413,14 @@
     },
     {
       "server": "Tomi",
-      "count": 4,
+      "count": 5,
       "reviews": [
+        {
+          "reviewer": "Lucas Ria",
+          "text": "Tomi was amazing and made us feel welcome and well taken care of.  Great service and great food.",
+          "date": "2026-12-10",
+          "rating": 5
+        },
         {
           "reviewer": "Kurt K",
           "text": "Tomi was amazing, attentive and provided excellent customer service. We'll be back!",
