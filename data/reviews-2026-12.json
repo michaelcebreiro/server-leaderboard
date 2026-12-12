@@ -1,8 +1,24 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-12T02:44:01.654Z",
-  "reviewCount": 56,
+  "fetchedAt": "2026-12-12T17:24:31.964Z",
+  "reviewCount": 58,
   "reviews": [
+    {
+      "reviewId": "6087157745511793931",
+      "reviewer": "Maddie",
+      "rating": 5,
+      "text": "Kaitlyn and Alex provided amazing service. Very attentive and extremely friendly. I love the local, my favourite place to come. The grilled salmon is amazing!",
+      "reviewDate": "2026-12-12T02:35:11.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6087156185511793777",
+      "reviewer": "Lindsey Allen",
+      "rating": 5,
+      "text": "Alex and Kaitlyn were very friendly and attentive. Amazing service at our favourite place to come.",
+      "reviewDate": "2026-12-12T02:33:55.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6087049685511783250",
       "reviewer": "Gab Balatan",

@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-12T02:44:01.722Z",
-  "reviewCount": 56,
-  "qualifyingReviewCount": 56,
+  "processedAt": "2026-12-12T17:24:32.025Z",
+  "reviewCount": 58,
+  "qualifyingReviewCount": 58,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -45,122 +45,122 @@
     },
     {
       "rank": 7,
-      "server": "Harrison",
+      "server": "Alex",
       "count": 2
     },
     {
       "rank": 8,
-      "server": "Nicola",
+      "server": "Harrison",
       "count": 2
     },
     {
       "rank": 9,
+      "server": "Kaitlyn S",
+      "count": 2
+    },
+    {
+      "rank": 10,
+      "server": "Nicola",
+      "count": 2
+    },
+    {
+      "rank": 11,
       "server": "Krystal",
       "count": 1
     },
     {
-      "rank": 10,
+      "rank": 12,
       "server": "Matthew",
       "count": 1
     },
     {
-      "rank": 11,
+      "rank": 13,
       "server": "Michael",
       "count": 1
     },
     {
-      "rank": 12,
+      "rank": 14,
       "server": "Addy",
       "count": 0
     },
     {
-      "rank": 13,
+      "rank": 15,
       "server": "Akiko",
       "count": 0
     },
     {
-      "rank": 14,
+      "rank": 16,
       "server": "Alessia",
       "count": 0
     },
     {
-      "rank": 15,
-      "server": "Alex",
-      "count": 0
-    },
-    {
-      "rank": 16,
+      "rank": 17,
       "server": "Annabel",
       "count": 0
     },
     {
-      "rank": 17,
+      "rank": 18,
       "server": "Ashley",
       "count": 0
     },
     {
-      "rank": 18,
+      "rank": 19,
       "server": "attitude",
       "count": 0
     },
     {
-      "rank": 19,
+      "rank": 20,
       "server": "Blake",
       "count": 0
     },
     {
-      "rank": 20,
+      "rank": 21,
       "server": "Carolina",
       "count": 0
     },
     {
-      "rank": 21,
+      "rank": 22,
       "server": "Colleen",
       "count": 0
     },
     {
-      "rank": 22,
+      "rank": 23,
       "server": "Danielle",
       "count": 0
     },
     {
-      "rank": 23,
+      "rank": 24,
       "server": "Derka",
       "count": 0
     },
     {
-      "rank": 24,
+      "rank": 25,
       "server": "Elaiza",
       "count": 0
     },
     {
-      "rank": 25,
+      "rank": 26,
       "server": "Eli",
       "count": 0
     },
     {
-      "rank": 26,
+      "rank": 27,
       "server": "Ewan",
       "count": 0
     },
     {
-      "rank": 27,
+      "rank": 28,
       "server": "Jackie G",
       "count": 0
     },
     {
-      "rank": 28,
+      "rank": 29,
       "server": "Jackie N",
       "count": 0
     },
     {
-      "rank": 29,
-      "server": "Kaitlyn M",
-      "count": 0
-    },
-    {
       "rank": 30,
-      "server": "Kaitlyn S",
+      "server": "Kaitlyn M",
       "count": 0
     },
     {
@@ -364,6 +364,24 @@
       ]
     },
     {
+      "server": "Kaitlyn S",
+      "count": 2,
+      "reviews": [
+        {
+          "reviewer": "Maddie",
+          "text": "Kaitlyn and Alex provided amazing service. Very attentive and extremely friendly. I love the local, my favourite place to come. The grilled salmon is amazing!",
+          "date": "2026-12-12",
+          "rating": 5
+        },
+        {
+          "reviewer": "Lindsey Allen",
+          "text": "Alex and Kaitlyn were very friendly and attentive. Amazing service at our favourite place to come.",
+          "date": "2026-12-12",
+          "rating": 5
+        }
+      ]
+    },
+    {
       "server": "Harrison",
       "count": 2,
       "reviews": [
@@ -377,6 +395,24 @@
           "reviewer": "Adrian Pinto",
           "text": "Great experience for Trivia Night on Tuesday. Harrison was amazing. He was very fun and attentive! Will definitely come back.",
           "date": "2026-12-02",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Alex",
+      "count": 2,
+      "reviews": [
+        {
+          "reviewer": "Maddie",
+          "text": "Kaitlyn and Alex provided amazing service. Very attentive and extremely friendly. I love the local, my favourite place to come. The grilled salmon is amazing!",
+          "date": "2026-12-12",
+          "rating": 5
+        },
+        {
+          "reviewer": "Lindsey Allen",
+          "text": "Alex and Kaitlyn were very friendly and attentive. Amazing service at our favourite place to come.",
+          "date": "2026-12-12",
           "rating": 5
         }
       ]
