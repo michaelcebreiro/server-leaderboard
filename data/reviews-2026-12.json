@@ -1,8 +1,48 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-11T09:21:27.547Z",
-  "reviewCount": 51,
+  "fetchedAt": "2026-12-12T02:44:01.654Z",
+  "reviewCount": 56,
   "reviews": [
+    {
+      "reviewId": "6087049685511783250",
+      "reviewer": "Gab Balatan",
+      "rating": 5,
+      "text": "Great service Maria!",
+      "reviewDate": "2026-12-11T23:53:42.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6087045125511782794",
+      "reviewer": "Thalia Ma",
+      "rating": 5,
+      "text": "super nice!!! maria is the best",
+      "reviewDate": "2026-12-11T23:49:17.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6087044555511782737",
+      "reviewer": "Kalen Taylor",
+      "rating": 5,
+      "text": "Maria was the best!!! Love her she was amazing. So attentive and her make up with gorgeous. Amazing experience!",
+      "reviewDate": "2026-12-11T23:47:49.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6086635425511742155",
+      "reviewer": "Holly Michaels",
+      "rating": 5,
+      "text": "Tomi was super friendly and made our business lunch a bunch of fun. Thanks",
+      "reviewDate": "2026-12-11T18:45:54.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6086613095511739934",
+      "reviewer": "Dr. Marsha Fearing",
+      "rating": 5,
+      "text": "Great service and food - music a little loud\nTami was great",
+      "reviewDate": "2026-12-11T18:31:03.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6085160505511595514",
       "reviewer": "Lucas Ria",
