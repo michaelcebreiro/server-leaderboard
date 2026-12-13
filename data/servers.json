@@ -193,10 +193,6 @@
       ]
     },
     {
-      "name": "attitude",
-      "aliases": []
-    },
-    {
       "name": "Will",
       "aliases": [
         "William"
@@ -254,6 +250,7 @@
     "truly",
     "Sofie",
     "floor",
-    "Kayla"
+    "Kayla",
+    "attitude"
   ]
 }
