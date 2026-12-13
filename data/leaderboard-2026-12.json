@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-12T17:24:32.025Z",
-  "reviewCount": 58,
-  "qualifyingReviewCount": 58,
+  "processedAt": "2026-12-13T07:00:12.059Z",
+  "reviewCount": 62,
+  "qualifyingReviewCount": 62,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -26,7 +26,7 @@
     {
       "rank": 3,
       "server": "Tomi",
-      "count": 6
+      "count": 7
     },
     {
       "rank": 4,
@@ -50,82 +50,82 @@
     },
     {
       "rank": 8,
-      "server": "Harrison",
+      "server": "Danielle",
       "count": 2
     },
     {
       "rank": 9,
-      "server": "Kaitlyn S",
+      "server": "Harrison",
       "count": 2
     },
     {
       "rank": 10,
-      "server": "Nicola",
+      "server": "Kaitlyn S",
       "count": 2
     },
     {
       "rank": 11,
-      "server": "Krystal",
-      "count": 1
+      "server": "Nicola",
+      "count": 2
     },
     {
       "rank": 12,
-      "server": "Matthew",
-      "count": 1
+      "server": "pie",
+      "count": 2
     },
     {
       "rank": 13,
-      "server": "Michael",
+      "server": "Addy",
       "count": 1
     },
     {
       "rank": 14,
-      "server": "Addy",
-      "count": 0
+      "server": "Krystal",
+      "count": 1
     },
     {
       "rank": 15,
+      "server": "Matthew",
+      "count": 1
+    },
+    {
+      "rank": 16,
+      "server": "Michael",
+      "count": 1
+    },
+    {
+      "rank": 17,
       "server": "Akiko",
       "count": 0
     },
     {
-      "rank": 16,
+      "rank": 18,
       "server": "Alessia",
       "count": 0
     },
     {
-      "rank": 17,
+      "rank": 19,
       "server": "Annabel",
       "count": 0
     },
     {
-      "rank": 18,
+      "rank": 20,
       "server": "Ashley",
       "count": 0
     },
     {
-      "rank": 19,
-      "server": "attitude",
-      "count": 0
-    },
-    {
-      "rank": 20,
+      "rank": 21,
       "server": "Blake",
       "count": 0
     },
     {
-      "rank": 21,
+      "rank": 22,
       "server": "Carolina",
       "count": 0
     },
     {
-      "rank": 22,
-      "server": "Colleen",
-      "count": 0
-    },
-    {
       "rank": 23,
-      "server": "Danielle",
+      "server": "Colleen",
       "count": 0
     },
     {
@@ -175,51 +175,46 @@
     },
     {
       "rank": 33,
-      "server": "Kayla",
-      "count": 0
-    },
-    {
-      "rank": 34,
       "server": "Mackenzie",
       "count": 0
     },
     {
-      "rank": 35,
+      "rank": 34,
       "server": "Maggie",
       "count": 0
     },
     {
-      "rank": 36,
+      "rank": 35,
       "server": "Matteo",
       "count": 0
     },
     {
-      "rank": 37,
+      "rank": 36,
       "server": "Meklit",
       "count": 0
     },
     {
-      "rank": 38,
+      "rank": 37,
       "server": "Nicky",
       "count": 0
     },
     {
-      "rank": 39,
+      "rank": 38,
       "server": "Nina",
       "count": 0
     },
     {
-      "rank": 40,
+      "rank": 39,
       "server": "Paulveen",
       "count": 0
     },
     {
-      "rank": 41,
+      "rank": 40,
       "server": "Sydney",
       "count": 0
     },
     {
-      "rank": 42,
+      "rank": 41,
       "server": "Zivko",
       "count": 0
     }
@@ -335,6 +330,24 @@
           "reviewer": "Grace Main",
           "text": "Nicola was super accommodating to our food allergies tonight. She went above and beyond running up and down the stairs to double check the food was safe for my celiac friend. She was extremely personable and fun  and overall a really sweet person. I’d happily come again!",
           "date": "2026-12-05",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Danielle",
+      "count": 2,
+      "reviews": [
+        {
+          "reviewer": "Ryan Cooper",
+          "text": "Food was exceptional. The enchiladas, the fires and Banna cream pie were exceptional. The refills on the pints and Diet Coke were consistent. Thanks to our server Danielle",
+          "date": "2026-12-13",
+          "rating": 5
+        },
+        {
+          "reviewer": "Roberto Pagliero",
+          "text": "Danielle was a great server brought my drinks and food in a timely manner and brought it all with a smile on her face!",
+          "date": "2026-12-13",
           "rating": 5
         }
       ]
@@ -467,11 +480,17 @@
     },
     {
       "server": "Tomi",
-      "count": 6,
+      "count": 7,
       "reviews": [
         {
           "reviewer": "Holly Michaels",
           "text": "Tomi was super friendly and made our business lunch a bunch of fun. Thanks",
+          "date": "2026-12-11",
+          "rating": 5
+        },
+        {
+          "reviewer": "Dr. Marsha Fearing",
+          "text": "Great service and food - music a little loud\nTami was great",
           "date": "2026-12-11",
           "rating": 5
         },
@@ -581,6 +600,36 @@
           "reviewer": "Marie",
           "text": "Krystal was our server, and she was amazing! She was so friendly and easy to chat with, and she made us feel welcome right away. We’d happily come back and ask to sit in her section again. Thanks for taking such great care of us, Krystal!",
           "date": "2026-12-07",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Addy",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Annabee",
+          "text": "Addison is amazing, and so is the food! We love coming here to eat after playing Pickleball down the street. Highly recommend!",
+          "date": "2026-12-12",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "pie",
+      "count": 2,
+      "reviews": [
+        {
+          "reviewer": "Ryan Cooper",
+          "text": "Food was exceptional. The enchiladas, the fires and Banna cream pie were exceptional. The refills on the pints and Diet Coke were consistent. Thanks to our server Danielle",
+          "date": "2026-12-13",
+          "rating": 5
+        },
+        {
+          "reviewer": "Filip Imbrogno",
+          "text": "Michael and Christina were fantastic and the banana cream pie was phenomenal. Would come back anytime.",
+          "date": "2026-12-06",
           "rating": 5
         }
       ]

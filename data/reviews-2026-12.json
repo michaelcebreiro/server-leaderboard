@@ -1,8 +1,40 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-12T17:24:31.964Z",
-  "reviewCount": 58,
+  "fetchedAt": "2026-12-13T07:00:11.851Z",
+  "reviewCount": 62,
   "reviews": [
+    {
+      "reviewId": "6088586625511936196",
+      "reviewer": "Ryan Cooper",
+      "rating": 5,
+      "text": "Food was exceptional. The enchiladas, the fires and Banna cream pie were exceptional. The refills on the pints and Diet Coke were consistent. Thanks to our server Danielle",
+      "reviewDate": "2026-12-13T05:16:16.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6088586405511936174",
+      "reviewer": "Roberto Pagliero",
+      "rating": 5,
+      "text": "Danielle was a great server brought my drinks and food in a timely manner and brought it all with a smile on her face!",
+      "reviewDate": "2026-12-13T05:14:58.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6088526625511930218",
+      "reviewer": "Marius Stan",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-12-13T03:30:11.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6087880175511865794",
+      "reviewer": "Annabee",
+      "rating": 5,
+      "text": "Addison is amazing, and so is the food! We love coming here to eat after playing Pickleball down the street. Highly recommend!",
+      "reviewDate": "2026-12-12T20:14:23.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6087157745511793931",
       "reviewer": "Maddie",
