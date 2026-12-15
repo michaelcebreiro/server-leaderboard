@@ -1,8 +1,32 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-14T10:33:51.672Z",
-  "reviewCount": 62,
+  "fetchedAt": "2026-12-15T07:59:03.024Z",
+  "reviewCount": 65,
   "reviews": [
+    {
+      "reviewId": "6091259614512202380",
+      "reviewer": "M G",
+      "rating": 4,
+      "text": "There are 4 LOCAL Public Eatery locations in Toronto. I visited the Leaside location. I went there after work with my colleagues. The restaurant was moderately busy at the time.\n\nUnfortunately my order was incorrect by accident, but was rectified right away. My server was apologetic and dealt with it professionally. She was very pleasant overall.\n\nI enjoyed my time there with my colleagues. I will be returning in the future. The only thing is the lack of availability of parking. I was lucky to find a spot, while my colleagues had to park in the residential area.",
+      "reviewDate": "2026-12-15T01:05:56.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6089908705512067740",
+      "reviewer": "Marcy",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-12-14T13:20:50.000Z",
+      "source": "OPENTABLE"
+    },
+    {
+      "reviewId": "6089908724512067741",
+      "reviewer": "Li",
+      "rating": 4,
+      "text": "",
+      "reviewDate": "2026-12-13T21:04:26.000Z",
+      "source": "OPENTABLE"
+    },
     {
       "reviewId": "6088586625511936196",
       "reviewer": "Ryan Cooper",

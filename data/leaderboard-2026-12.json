@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-14T10:33:51.943Z",
-  "reviewCount": 62,
-  "qualifyingReviewCount": 62,
+  "processedAt": "2026-12-15T07:59:03.121Z",
+  "reviewCount": 65,
+  "qualifyingReviewCount": 65,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -15,12 +15,12 @@
   "standings": [
     {
       "rank": 1,
-      "server": "Maria",
-      "count": 10
+      "server": "Will",
+      "count": 11
     },
     {
       "rank": 2,
-      "server": "Will",
+      "server": "Maria",
       "count": 10
     },
     {
@@ -528,8 +528,14 @@
     },
     {
       "server": "Will",
-      "count": 10,
+      "count": 11,
       "reviews": [
+        {
+          "reviewer": "M G",
+          "text": "There are 4 LOCAL Public Eatery locations in Toronto. I visited the Leaside location. I went there after work with my colleagues. The restaurant was moderately busy at the time.\n\nUnfortunately my order was incorrect by accident, but was rectified right away. My server was apologetic and dealt with it professionally. She was very pleasant overall.\n\nI enjoyed my time there with my colleagues. I will be returning in the future. The only thing is the lack of availability of parking. I was lucky to find a spot, while my colleagues had to park in the residential area.",
+          "date": "2026-12-15",
+          "rating": 4
+        },
         {
           "reviewer": "Avery Clute",
           "text": "Came for Trivia and had Will as our server. He was so friendly and attentive.",
