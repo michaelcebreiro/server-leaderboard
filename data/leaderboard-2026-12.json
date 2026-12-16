@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-15T07:59:03.121Z",
-  "reviewCount": 65,
-  "qualifyingReviewCount": 65,
+  "processedAt": "2026-12-16T03:38:46.622Z",
+  "reviewCount": 74,
+  "qualifyingReviewCount": 74,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -15,32 +15,32 @@
   "standings": [
     {
       "rank": 1,
-      "server": "Will",
-      "count": 11
+      "server": "Maria",
+      "count": 12
     },
     {
       "rank": 2,
-      "server": "Maria",
-      "count": 10
+      "server": "Will",
+      "count": 12
     },
     {
       "rank": 3,
+      "server": "Brooke",
+      "count": 9
+    },
+    {
+      "rank": 4,
       "server": "Tomi",
       "count": 7
     },
     {
-      "rank": 4,
+      "rank": 5,
       "server": "Christina",
       "count": 4
     },
     {
-      "rank": 5,
-      "server": "Aisia",
-      "count": 3
-    },
-    {
       "rank": 6,
-      "server": "Brooke",
+      "server": "Aisia",
       "count": 3
     },
     {
@@ -95,126 +95,131 @@
     },
     {
       "rank": 17,
+      "server": "tacos",
+      "count": 1
+    },
+    {
+      "rank": 18,
       "server": "Akiko",
       "count": 0
     },
     {
-      "rank": 18,
+      "rank": 19,
       "server": "Alessia",
       "count": 0
     },
     {
-      "rank": 19,
+      "rank": 20,
       "server": "Annabel",
       "count": 0
     },
     {
-      "rank": 20,
+      "rank": 21,
       "server": "Ashley",
       "count": 0
     },
     {
-      "rank": 21,
+      "rank": 22,
       "server": "Blake",
       "count": 0
     },
     {
-      "rank": 22,
+      "rank": 23,
       "server": "Carolina",
       "count": 0
     },
     {
-      "rank": 23,
+      "rank": 24,
       "server": "Colleen",
       "count": 0
     },
     {
-      "rank": 24,
+      "rank": 25,
       "server": "Derka",
       "count": 0
     },
     {
-      "rank": 25,
+      "rank": 26,
       "server": "Elaiza",
       "count": 0
     },
     {
-      "rank": 26,
+      "rank": 27,
       "server": "Eli",
       "count": 0
     },
     {
-      "rank": 27,
+      "rank": 28,
       "server": "Ewan",
       "count": 0
     },
     {
-      "rank": 28,
+      "rank": 29,
       "server": "Jackie G",
       "count": 0
     },
     {
-      "rank": 29,
+      "rank": 30,
       "server": "Jackie N",
       "count": 0
     },
     {
-      "rank": 30,
+      "rank": 31,
       "server": "Kaitlyn M",
       "count": 0
     },
     {
-      "rank": 31,
+      "rank": 32,
       "server": "Kalypsa",
       "count": 0
     },
     {
-      "rank": 32,
+      "rank": 33,
       "server": "Karina",
       "count": 0
     },
     {
-      "rank": 33,
+      "rank": 34,
       "server": "Mackenzie",
       "count": 0
     },
     {
-      "rank": 34,
+      "rank": 35,
       "server": "Maggie",
       "count": 0
     },
     {
-      "rank": 35,
+      "rank": 36,
       "server": "Matteo",
       "count": 0
     },
     {
-      "rank": 36,
+      "rank": 37,
       "server": "Meklit",
       "count": 0
     },
     {
-      "rank": 37,
+      "rank": 38,
       "server": "Nicky",
       "count": 0
     },
     {
-      "rank": 38,
+      "rank": 39,
       "server": "Nina",
       "count": 0
     },
     {
-      "rank": 39,
+      "rank": 40,
       "server": "Paulveen",
       "count": 0
     },
     {
-      "rank": 40,
+      "rank": 41,
       "server": "Sydney",
       "count": 0
     },
     {
-      "rank": 41,
+      "rank": 42,
       "server": "Zivko",
       "count": 0
     }
@@ -252,8 +257,20 @@
     },
     {
       "server": "Maria",
-      "count": 10,
+      "count": 12,
       "reviews": [
+        {
+          "reviewer": "Claire Ma",
+          "text": "Great food and Amazing service from Maria❤️we had an amazing time 🥰",
+          "date": "2026-12-16",
+          "rating": 5
+        },
+        {
+          "reviewer": "Kyle Simpson",
+          "text": "Maria was great! Very attentive!",
+          "date": "2026-12-16",
+          "rating": 5
+        },
         {
           "reviewer": "Gab Balatan",
           "text": "Great service Maria!",
@@ -354,8 +371,44 @@
     },
     {
       "server": "Brooke",
-      "count": 3,
+      "count": 9,
       "reviews": [
+        {
+          "reviewer": "Layne MacDermaid",
+          "text": "Brooke greeted us and we picked a table in her section - lucky for us!  She was very cheerful and helpful as we looked over the menu.  We had a great leisurely lunch and we're happy we picked the Leaside location.",
+          "date": "2026-12-16",
+          "rating": 5
+        },
+        {
+          "reviewer": "Jenna MacDermaid",
+          "text": "Brooke was so lovely in ensuring my family had a great lunch. Made every effort to help my mom find something low spice on the menu and checked in after the first few bites to make sure it was the right choice.  “We don’t get fun servers like her too often” my dad says, as he’s from a small town.",
+          "date": "2026-12-15",
+          "rating": 4
+        },
+        {
+          "reviewer": "Columbia Roy",
+          "text": "The fish tacos were great, big thanks to Brooke for attentive and friendly service.",
+          "date": "2026-12-15",
+          "rating": 4
+        },
+        {
+          "reviewer": "Hazal Apaydin",
+          "text": "Our server Brooke was great , the food was amazing. Will definitely come again soon !",
+          "date": "2026-12-15",
+          "rating": 5
+        },
+        {
+          "reviewer": "Marisa P",
+          "text": "Just had lunch at the Local Public Eatery and Brooke was our server. She was FANTASTIC! Highly recommend coming here and ask for her :)",
+          "date": "2026-12-15",
+          "rating": 5
+        },
+        {
+          "reviewer": "Kristen T",
+          "text": "First time here for lunch and had a great experience! Brooke was an excellent server and made a delicious reco with the Ahi Tuna bowl. Would highly recommend!",
+          "date": "2026-12-15",
+          "rating": 5
+        },
         {
           "reviewer": "Andrzej Jasinski",
           "text": "Brooke was amazing with her service and hospitality!",
@@ -528,8 +581,14 @@
     },
     {
       "server": "Will",
-      "count": 11,
+      "count": 12,
       "reviews": [
+        {
+          "reviewer": "Hazal Apaydin",
+          "text": "Our server Brooke was great , the food was amazing. Will definitely come again soon !",
+          "date": "2026-12-15",
+          "rating": 5
+        },
         {
           "reviewer": "M G",
           "text": "There are 4 LOCAL Public Eatery locations in Toronto. I visited the Leaside location. I went there after work with my colleagues. The restaurant was moderately busy at the time.\n\nUnfortunately my order was incorrect by accident, but was rectified right away. My server was apologetic and dealt with it professionally. She was very pleasant overall.\n\nI enjoyed my time there with my colleagues. I will be returning in the future. The only thing is the lack of availability of parking. I was lucky to find a spot, while my colleagues had to park in the residential area.",
@@ -637,6 +696,18 @@
           "text": "Michael and Christina were fantastic and the banana cream pie was phenomenal. Would come back anytime.",
           "date": "2026-12-06",
           "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "tacos",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Columbia Roy",
+          "text": "The fish tacos were great, big thanks to Brooke for attentive and friendly service.",
+          "date": "2026-12-15",
+          "rating": 4
         }
       ]
     }

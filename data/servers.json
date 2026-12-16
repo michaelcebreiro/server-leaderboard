@@ -225,6 +225,10 @@
     {
       "name": "pie",
       "aliases": []
+    },
+    {
+      "name": "tacos",
+      "aliases": []
     }
   ],
   "removed": [

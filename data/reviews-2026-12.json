@@ -1,8 +1,80 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-15T07:59:03.024Z",
-  "reviewCount": 65,
+  "fetchedAt": "2026-12-16T03:38:46.564Z",
+  "reviewCount": 74,
   "reviews": [
+    {
+      "reviewId": "6094022885512477681",
+      "reviewer": "Claire Ma",
+      "rating": 5,
+      "text": "Great food and Amazing service from Maria❤️we had an amazing time 🥰",
+      "reviewDate": "2026-12-16T02:13:33.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6094011145512476509",
+      "reviewer": "Layne MacDermaid",
+      "rating": 5,
+      "text": "Brooke greeted us and we picked a table in her section - lucky for us!  She was very cheerful and helpful as we looked over the menu.  We had a great leisurely lunch and we're happy we picked the Leaside location.",
+      "reviewDate": "2026-12-16T02:05:44.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6094000115512475422",
+      "reviewer": "Kyle Simpson",
+      "rating": 5,
+      "text": "Maria was great! Very attentive!",
+      "reviewDate": "2026-12-16T01:46:51.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6093311984512407007",
+      "reviewer": "Jenna MacDermaid",
+      "rating": 4,
+      "text": "Brooke was so lovely in ensuring my family had a great lunch. Made every effort to help my mom find something low spice on the menu and checked in after the first few bites to make sure it was the right choice.  “We don’t get fun servers like her too often” my dad says, as he’s from a small town.",
+      "reviewDate": "2026-12-15T19:45:06.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6093272094512403032",
+      "reviewer": "Columbia Roy",
+      "rating": 4,
+      "text": "The fish tacos were great, big thanks to Brooke for attentive and friendly service.",
+      "reviewDate": "2026-12-15T19:31:27.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6093222175512398055",
+      "reviewer": "Hazal Apaydin",
+      "rating": 5,
+      "text": "Our server Brooke was great , the food was amazing. Will definitely come again soon !",
+      "reviewDate": "2026-12-15T19:19:23.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6093220525512397891",
+      "reviewer": "Marisa P",
+      "rating": 5,
+      "text": "Just had lunch at the Local Public Eatery and Brooke was our server. She was FANTASTIC! Highly recommend coming here and ask for her :)",
+      "reviewDate": "2026-12-15T19:19:14.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6093220445512397883",
+      "reviewer": "Kristen T",
+      "rating": 5,
+      "text": "First time here for lunch and had a great experience! Brooke was an excellent server and made a delicious reco with the Ahi Tuna bowl. Would highly recommend!",
+      "reviewDate": "2026-12-15T19:18:56.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6093218175512397659",
+      "reviewer": "G Gallo",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-12-15T19:17:47.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6091259614512202380",
       "reviewer": "M G",
