@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-17T02:50:52.148Z",
-  "reviewCount": 74,
-  "qualifyingReviewCount": 74,
+  "processedAt": "2026-12-17T09:26:40.149Z",
+  "reviewCount": 76,
+  "qualifyingReviewCount": 76,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -15,12 +15,12 @@
   "standings": [
     {
       "rank": 1,
-      "server": "Maria",
-      "count": 12
+      "server": "Will",
+      "count": 13
     },
     {
       "rank": 2,
-      "server": "Will",
+      "server": "Maria",
       "count": 12
     },
     {
@@ -45,181 +45,186 @@
     },
     {
       "rank": 7,
+      "server": "tonight",
+      "count": 3
+    },
+    {
+      "rank": 8,
       "server": "Alex",
       "count": 2
     },
     {
-      "rank": 8,
+      "rank": 9,
       "server": "Danielle",
       "count": 2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "server": "Harrison",
       "count": 2
     },
     {
-      "rank": 10,
+      "rank": 11,
       "server": "Kaitlyn S",
       "count": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "server": "Nicola",
       "count": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "server": "pie",
       "count": 2
     },
     {
-      "rank": 13,
+      "rank": 14,
       "server": "Addy",
       "count": 1
     },
     {
-      "rank": 14,
+      "rank": 15,
       "server": "Krystal",
       "count": 1
     },
     {
-      "rank": 15,
-      "server": "Matthew",
-      "count": 1
-    },
-    {
       "rank": 16,
-      "server": "Michael",
+      "server": "Maggie",
       "count": 1
     },
     {
       "rank": 17,
-      "server": "tacos",
+      "server": "Matthew",
       "count": 1
     },
     {
       "rank": 18,
+      "server": "Michael",
+      "count": 1
+    },
+    {
+      "rank": 19,
+      "server": "tacos",
+      "count": 1
+    },
+    {
+      "rank": 20,
       "server": "Akiko",
       "count": 0
     },
     {
-      "rank": 19,
+      "rank": 21,
       "server": "Alessia",
       "count": 0
     },
     {
-      "rank": 20,
+      "rank": 22,
       "server": "Annabel",
       "count": 0
     },
     {
-      "rank": 21,
+      "rank": 23,
       "server": "Ashley",
       "count": 0
     },
     {
-      "rank": 22,
+      "rank": 24,
       "server": "Blake",
       "count": 0
     },
     {
-      "rank": 23,
+      "rank": 25,
       "server": "Carolina",
       "count": 0
     },
     {
-      "rank": 24,
+      "rank": 26,
       "server": "Colleen",
       "count": 0
     },
     {
-      "rank": 25,
+      "rank": 27,
       "server": "Derka",
       "count": 0
     },
     {
-      "rank": 26,
+      "rank": 28,
       "server": "Elaiza",
       "count": 0
     },
     {
-      "rank": 27,
+      "rank": 29,
       "server": "Eli",
       "count": 0
     },
     {
-      "rank": 28,
+      "rank": 30,
       "server": "Ewan",
       "count": 0
     },
     {
-      "rank": 29,
+      "rank": 31,
       "server": "Jackie G",
       "count": 0
     },
     {
-      "rank": 30,
+      "rank": 32,
       "server": "Jackie N",
       "count": 0
     },
     {
-      "rank": 31,
+      "rank": 33,
       "server": "Kaitlyn M",
       "count": 0
     },
     {
-      "rank": 32,
+      "rank": 34,
       "server": "Kalypsa",
       "count": 0
     },
     {
-      "rank": 33,
+      "rank": 35,
       "server": "Karina",
       "count": 0
     },
     {
-      "rank": 34,
+      "rank": 36,
       "server": "Mackenzie",
       "count": 0
     },
     {
-      "rank": 35,
-      "server": "Maggie",
-      "count": 0
-    },
-    {
-      "rank": 36,
+      "rank": 37,
       "server": "Matteo",
       "count": 0
     },
     {
-      "rank": 37,
+      "rank": 38,
       "server": "Meklit",
       "count": 0
     },
     {
-      "rank": 38,
+      "rank": 39,
       "server": "Nicky",
       "count": 0
     },
     {
-      "rank": 39,
+      "rank": 40,
       "server": "Nina",
       "count": 0
     },
     {
-      "rank": 40,
+      "rank": 41,
       "server": "Paulveen",
       "count": 0
     },
     {
-      "rank": 41,
+      "rank": 42,
       "server": "Sydney",
       "count": 0
     },
     {
-      "rank": 42,
+      "rank": 43,
       "server": "Zivko",
       "count": 0
     }
@@ -581,8 +586,14 @@
     },
     {
       "server": "Will",
-      "count": 12,
+      "count": 13,
       "reviews": [
+        {
+          "reviewer": "Joel Gibson",
+          "text": "Will was our server tonight, and he was amazing! Super friendly, attentive, and accommodating. He’s a rocking server!",
+          "date": "2026-12-17",
+          "rating": 5
+        },
         {
           "reviewer": "Hazal Apaydin",
           "text": "Our server Brooke was great , the food was amazing. Will definitely come again soon !",
@@ -658,6 +669,18 @@
       ]
     },
     {
+      "server": "Maggie",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Kyle A (TheFoodDude)",
+          "text": "Maggie was a great help. Food was good.",
+          "date": "2026-12-17",
+          "rating": 5
+        }
+      ]
+    },
+    {
       "server": "Krystal",
       "count": 1,
       "reviews": [
@@ -708,6 +731,30 @@
           "text": "The fish tacos were great, big thanks to Brooke for attentive and friendly service.",
           "date": "2026-12-15",
           "rating": 4
+        }
+      ]
+    },
+    {
+      "server": "tonight",
+      "count": 3,
+      "reviews": [
+        {
+          "reviewer": "Joel Gibson",
+          "text": "Will was our server tonight, and he was amazing! Super friendly, attentive, and accommodating. He’s a rocking server!",
+          "date": "2026-12-17",
+          "rating": 5
+        },
+        {
+          "reviewer": "mark trenholm",
+          "text": "We’re served by Will tonight.  He was so helpful with the kids and trivia.",
+          "date": "2026-12-09",
+          "rating": 5
+        },
+        {
+          "reviewer": "Grace Main",
+          "text": "Nicola was super accommodating to our food allergies tonight. She went above and beyond running up and down the stairs to double check the food was safe for my celiac friend. She was extremely personable and fun  and overall a really sweet person. I’d happily come again!",
+          "date": "2026-12-05",
+          "rating": 5
         }
       ]
     }
