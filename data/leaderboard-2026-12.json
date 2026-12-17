@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-17T20:29:10.720Z",
-  "reviewCount": 0,
-  "qualifyingReviewCount": 0,
+  "processedAt": "2026-12-17T23:49:22.569Z",
+  "reviewCount": 76,
+  "qualifyingReviewCount": 76,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -15,212 +15,212 @@
   "standings": [
     {
       "rank": 1,
-      "server": "Addy",
-      "count": 0
+      "server": "Will",
+      "count": 13
     },
     {
       "rank": 2,
-      "server": "Aisia",
-      "count": 0
+      "server": "Maria",
+      "count": 12
     },
     {
       "rank": 3,
+      "server": "Brooke",
+      "count": 9
+    },
+    {
+      "rank": 4,
+      "server": "Tomi",
+      "count": 7
+    },
+    {
+      "rank": 5,
+      "server": "Christina",
+      "count": 4
+    },
+    {
+      "rank": 6,
+      "server": "Aisia",
+      "count": 3
+    },
+    {
+      "rank": 7,
+      "server": "tonight",
+      "count": 3
+    },
+    {
+      "rank": 8,
+      "server": "Alex",
+      "count": 2
+    },
+    {
+      "rank": 9,
+      "server": "Danielle",
+      "count": 2
+    },
+    {
+      "rank": 10,
+      "server": "Harrison",
+      "count": 2
+    },
+    {
+      "rank": 11,
+      "server": "Kaitlyn S",
+      "count": 2
+    },
+    {
+      "rank": 12,
+      "server": "Nicola",
+      "count": 2
+    },
+    {
+      "rank": 13,
+      "server": "pie",
+      "count": 2
+    },
+    {
+      "rank": 14,
+      "server": "Addy",
+      "count": 1
+    },
+    {
+      "rank": 15,
+      "server": "Krystal",
+      "count": 1
+    },
+    {
+      "rank": 16,
+      "server": "Maggie",
+      "count": 1
+    },
+    {
+      "rank": 17,
+      "server": "Matthew",
+      "count": 1
+    },
+    {
+      "rank": 18,
+      "server": "Michael",
+      "count": 1
+    },
+    {
+      "rank": 19,
+      "server": "tacos",
+      "count": 1
+    },
+    {
+      "rank": 20,
       "server": "Akiko",
       "count": 0
     },
     {
-      "rank": 4,
+      "rank": 21,
       "server": "Alessia",
       "count": 0
     },
     {
-      "rank": 5,
-      "server": "Alex",
-      "count": 0
-    },
-    {
-      "rank": 6,
+      "rank": 22,
       "server": "Annabel",
       "count": 0
     },
     {
-      "rank": 7,
+      "rank": 23,
       "server": "Ashley",
       "count": 0
     },
     {
-      "rank": 8,
+      "rank": 24,
       "server": "Blake",
       "count": 0
     },
     {
-      "rank": 9,
-      "server": "Brooke",
-      "count": 0
-    },
-    {
-      "rank": 10,
+      "rank": 25,
       "server": "Carolina",
       "count": 0
     },
     {
-      "rank": 11,
-      "server": "Christina",
-      "count": 0
-    },
-    {
-      "rank": 12,
+      "rank": 26,
       "server": "Colleen",
       "count": 0
     },
     {
-      "rank": 13,
-      "server": "Danielle",
-      "count": 0
-    },
-    {
-      "rank": 14,
+      "rank": 27,
       "server": "Derka",
       "count": 0
     },
     {
-      "rank": 15,
+      "rank": 28,
       "server": "Elaiza",
       "count": 0
     },
     {
-      "rank": 16,
+      "rank": 29,
       "server": "Eli",
       "count": 0
     },
     {
-      "rank": 17,
+      "rank": 30,
       "server": "Ewan",
       "count": 0
     },
     {
-      "rank": 18,
-      "server": "Harrison",
-      "count": 0
-    },
-    {
-      "rank": 19,
+      "rank": 31,
       "server": "Jackie G",
       "count": 0
     },
     {
-      "rank": 20,
+      "rank": 32,
       "server": "Jackie N",
       "count": 0
     },
     {
-      "rank": 21,
+      "rank": 33,
       "server": "Kaitlyn M",
       "count": 0
     },
     {
-      "rank": 22,
-      "server": "Kaitlyn S",
-      "count": 0
-    },
-    {
-      "rank": 23,
+      "rank": 34,
       "server": "Kalypsa",
       "count": 0
     },
     {
-      "rank": 24,
+      "rank": 35,
       "server": "Karina",
       "count": 0
     },
     {
-      "rank": 25,
-      "server": "Krystal",
-      "count": 0
-    },
-    {
-      "rank": 26,
+      "rank": 36,
       "server": "Mackenzie",
       "count": 0
     },
     {
-      "rank": 27,
-      "server": "Maggie",
-      "count": 0
-    },
-    {
-      "rank": 28,
-      "server": "Maria",
-      "count": 0
-    },
-    {
-      "rank": 29,
+      "rank": 37,
       "server": "Matteo",
       "count": 0
     },
     {
-      "rank": 30,
-      "server": "Matthew",
-      "count": 0
-    },
-    {
-      "rank": 31,
+      "rank": 38,
       "server": "Meklit",
       "count": 0
     },
     {
-      "rank": 32,
-      "server": "Michael",
-      "count": 0
-    },
-    {
-      "rank": 33,
+      "rank": 39,
       "server": "Nicky",
       "count": 0
     },
     {
-      "rank": 34,
-      "server": "Nicola",
-      "count": 0
-    },
-    {
-      "rank": 35,
+      "rank": 40,
       "server": "Nina",
       "count": 0
     },
     {
-      "rank": 36,
+      "rank": 41,
       "server": "Paulveen",
       "count": 0
     },
     {
-      "rank": 37,
-      "server": "pie",
-      "count": 0
-    },
-    {
-      "rank": 38,
-      "server": "Sydney",
-      "count": 0
-    },
-    {
-      "rank": 39,
-      "server": "tacos",
-      "count": 0
-    },
-    {
-      "rank": 40,
-      "server": "Tomi",
-      "count": 0
-    },
-    {
-      "rank": 41,
-      "server": "tonight",
-      "count": 0
-    },
-    {
       "rank": 42,
-      "server": "Will",
+      "server": "Sydney",
       "count": 0
     },
     {
@@ -229,5 +229,534 @@
       "count": 0
     }
   ],
-  "mentions": []
+  "mentions": [
+    {
+      "server": "Christina",
+      "count": 4,
+      "reviews": [
+        {
+          "reviewer": "Matt Irvine",
+          "text": "Had a great Monday night with Kristina as our server, will be back in her section on Monday nights!",
+          "date": "2026-12-08",
+          "rating": 5
+        },
+        {
+          "reviewer": "Andrew Doane",
+          "text": "I had a wonderful time at the local. Kristina was an incredible server.",
+          "date": "2026-12-08",
+          "rating": 5
+        },
+        {
+          "reviewer": "Aron Brooks",
+          "text": "Christina was the best server!",
+          "date": "2026-12-08",
+          "rating": 5
+        },
+        {
+          "reviewer": "Filip Imbrogno",
+          "text": "Michael and Christina were fantastic and the banana cream pie was phenomenal. Would come back anytime.",
+          "date": "2026-12-06",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Maria",
+      "count": 12,
+      "reviews": [
+        {
+          "reviewer": "Claire Ma",
+          "text": "Great food and Amazing service from Maria❤️we had an amazing time 🥰",
+          "date": "2026-12-16",
+          "rating": 5
+        },
+        {
+          "reviewer": "Kyle Simpson",
+          "text": "Maria was great! Very attentive!",
+          "date": "2026-12-16",
+          "rating": 5
+        },
+        {
+          "reviewer": "Gab Balatan",
+          "text": "Great service Maria!",
+          "date": "2026-12-11",
+          "rating": 5
+        },
+        {
+          "reviewer": "Thalia Ma",
+          "text": "super nice!!! maria is the best",
+          "date": "2026-12-11",
+          "rating": 5
+        },
+        {
+          "reviewer": "Kalen Taylor",
+          "text": "Maria was the best!!! Love her she was amazing. So attentive and her make up with gorgeous. Amazing experience!",
+          "date": "2026-12-11",
+          "rating": 5
+        },
+        {
+          "reviewer": "Keziah K",
+          "text": "Maria was a fantastic server. She was super friendly and knowledgeable about the menu and provided recommendations. Will definitely be back :)",
+          "date": "2026-12-06",
+          "rating": 5
+        },
+        {
+          "reviewer": "Brittany McLeod",
+          "text": "Maria was really great! Made sure we had everything we needed. Thank you!",
+          "date": "2026-12-06",
+          "rating": 4
+        },
+        {
+          "reviewer": "Teddy Vihant",
+          "text": "Maria was amazing!!!!",
+          "date": "2026-12-06",
+          "rating": 5
+        },
+        {
+          "reviewer": "Daniel Asis",
+          "text": "Maria made my experience the best it could be. Would return",
+          "date": "2026-12-05",
+          "rating": 5
+        },
+        {
+          "reviewer": "Sam Maldonado",
+          "text": "Maria was amazing as always!!",
+          "date": "2026-12-03",
+          "rating": 5
+        },
+        {
+          "reviewer": "Christos Platis",
+          "text": "Maria was amazing!",
+          "date": "2026-12-03",
+          "rating": 5
+        },
+        {
+          "reviewer": "Jake Maldonado",
+          "text": "Great atmosphere and service, Maria was great!",
+          "date": "2026-12-03",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Nicola",
+      "count": 2,
+      "reviews": [
+        {
+          "reviewer": "Justine McCloskey",
+          "text": "Nicola was incredible and helped me navigate the gluten free options on the menu with ease. I am a celiac with high sensitivity and she made sure to check all ingredients and make sure everything was prepared safely. On top of that, the food was incredible! And I was so happy to have a gluten free beer option available! Great burgers, dedicated fryer for delicious fries, overall ecstatic!",
+          "date": "2026-12-05",
+          "rating": 5
+        },
+        {
+          "reviewer": "Grace Main",
+          "text": "Nicola was super accommodating to our food allergies tonight. She went above and beyond running up and down the stairs to double check the food was safe for my celiac friend. She was extremely personable and fun  and overall a really sweet person. I’d happily come again!",
+          "date": "2026-12-05",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Danielle",
+      "count": 2,
+      "reviews": [
+        {
+          "reviewer": "Ryan Cooper",
+          "text": "Food was exceptional. The enchiladas, the fires and Banna cream pie were exceptional. The refills on the pints and Diet Coke were consistent. Thanks to our server Danielle",
+          "date": "2026-12-13",
+          "rating": 5
+        },
+        {
+          "reviewer": "Roberto Pagliero",
+          "text": "Danielle was a great server brought my drinks and food in a timely manner and brought it all with a smile on her face!",
+          "date": "2026-12-13",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Brooke",
+      "count": 9,
+      "reviews": [
+        {
+          "reviewer": "Layne MacDermaid",
+          "text": "Brooke greeted us and we picked a table in her section - lucky for us!  She was very cheerful and helpful as we looked over the menu.  We had a great leisurely lunch and we're happy we picked the Leaside location.",
+          "date": "2026-12-16",
+          "rating": 5
+        },
+        {
+          "reviewer": "Jenna MacDermaid",
+          "text": "Brooke was so lovely in ensuring my family had a great lunch. Made every effort to help my mom find something low spice on the menu and checked in after the first few bites to make sure it was the right choice.  “We don’t get fun servers like her too often” my dad says, as he’s from a small town.",
+          "date": "2026-12-15",
+          "rating": 4
+        },
+        {
+          "reviewer": "Columbia Roy",
+          "text": "The fish tacos were great, big thanks to Brooke for attentive and friendly service.",
+          "date": "2026-12-15",
+          "rating": 4
+        },
+        {
+          "reviewer": "Hazal Apaydin",
+          "text": "Our server Brooke was great , the food was amazing. Will definitely come again soon !",
+          "date": "2026-12-15",
+          "rating": 5
+        },
+        {
+          "reviewer": "Marisa P",
+          "text": "Just had lunch at the Local Public Eatery and Brooke was our server. She was FANTASTIC! Highly recommend coming here and ask for her :)",
+          "date": "2026-12-15",
+          "rating": 5
+        },
+        {
+          "reviewer": "Kristen T",
+          "text": "First time here for lunch and had a great experience! Brooke was an excellent server and made a delicious reco with the Ahi Tuna bowl. Would highly recommend!",
+          "date": "2026-12-15",
+          "rating": 5
+        },
+        {
+          "reviewer": "Andrzej Jasinski",
+          "text": "Brooke was amazing with her service and hospitality!",
+          "date": "2026-12-08",
+          "rating": 5
+        },
+        {
+          "reviewer": "Mari Souza",
+          "text": "Brooke was the one did amazing service!\nShe deserves a raise ☺️",
+          "date": "2026-12-08",
+          "rating": 5
+        },
+        {
+          "reviewer": "Ryan",
+          "text": "Delicious food and great service from Brooke! Really enjoyed our brunch and will definitely be back",
+          "date": "2026-12-06",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "server": "Kaitlyn S",
+      "count": 2,
+      "reviews": [
+        {
+          "reviewer": "Maddie",
+          "text": "Kaitlyn and Alex provided amazing service. Very attentive and extremely friendly. I love the local, my favourite place to come. The grilled salmon is amazing!",
+          "date": "2026-12-12",
+          "rating": 5
+        },
+        {
+          "reviewer": "Lindsey Allen",
+          "text": "Alex and Kaitlyn were very friendly and attentive. Amazing service at our favourite place to come.",
+          "date": "2026-12-12",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Harrison",
+      "count": 2,
+      "reviews": [
+        {
+          "reviewer": "Irina Marukhnyak",
+          "text": "Have been here a few times and today Dec 8/26, wonderful service by Harrison. Attentive, friendly, patient and very helpful.  A great vibe and atmosphere a must try.  Super yummy shrimp dumpling and deluxe burger. Highly recommended, we shall be back soon. Thanks so much",
+          "date": "2026-12-08",
+          "rating": 5
+        },
+        {
+          "reviewer": "Adrian Pinto",
+          "text": "Great experience for Trivia Night on Tuesday. Harrison was amazing. He was very fun and attentive! Will definitely come back.",
+          "date": "2026-12-02",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Alex",
+      "count": 2,
+      "reviews": [
+        {
+          "reviewer": "Maddie",
+          "text": "Kaitlyn and Alex provided amazing service. Very attentive and extremely friendly. I love the local, my favourite place to come. The grilled salmon is amazing!",
+          "date": "2026-12-12",
+          "rating": 5
+        },
+        {
+          "reviewer": "Lindsey Allen",
+          "text": "Alex and Kaitlyn were very friendly and attentive. Amazing service at our favourite place to come.",
+          "date": "2026-12-12",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Aisia",
+      "count": 3,
+      "reviews": [
+        {
+          "reviewer": "Steven Martin",
+          "text": "Aisia was awesome. Terrific server.",
+          "date": "2026-12-06",
+          "rating": 5
+        },
+        {
+          "reviewer": "Nick Chronis",
+          "text": "Asia was a huge vibe",
+          "date": "2026-12-05",
+          "rating": 5
+        },
+        {
+          "reviewer": "Kathleen Mukhtarian",
+          "text": "Our server Aisia was wonderful. The food and service were outstanding.",
+          "date": "2026-12-05",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Matthew",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Anita Carroll",
+          "text": "Our waiter Matthew was genuine, friendly, efficient and sweet!  Food was excellent!",
+          "date": "2026-12-05",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Michael",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Filip Imbrogno",
+          "text": "Michael and Christina were fantastic and the banana cream pie was phenomenal. Would come back anytime.",
+          "date": "2026-12-06",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Tomi",
+      "count": 7,
+      "reviews": [
+        {
+          "reviewer": "Holly Michaels",
+          "text": "Tomi was super friendly and made our business lunch a bunch of fun. Thanks",
+          "date": "2026-12-11",
+          "rating": 5
+        },
+        {
+          "reviewer": "Dr. Marsha Fearing",
+          "text": "Great service and food - music a little loud\nTami was great",
+          "date": "2026-12-11",
+          "rating": 5
+        },
+        {
+          "reviewer": "Lucas Ria",
+          "text": "Tomi was amazing and made us feel welcome and well taken care of.  Great service and great food.",
+          "date": "2026-12-10",
+          "rating": 5
+        },
+        {
+          "reviewer": "Kurt K",
+          "text": "Tomi was amazing, attentive and provided excellent customer service. We'll be back!",
+          "date": "2026-12-06",
+          "rating": 5
+        },
+        {
+          "reviewer": "Angela Jennings",
+          "text": "Tomi our server was fantastic!",
+          "date": "2026-12-03",
+          "rating": 5
+        },
+        {
+          "reviewer": "Andy Fernando",
+          "text": "Tomi was great.",
+          "date": "2026-12-03",
+          "rating": 5
+        },
+        {
+          "reviewer": "Stephen Marasigan",
+          "text": "Tomi was really good and made our reservation felt very special! Thanks Tomi",
+          "date": "2026-12-03",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Will",
+      "count": 13,
+      "reviews": [
+        {
+          "reviewer": "Joel Gibson",
+          "text": "Will was our server tonight, and he was amazing! Super friendly, attentive, and accommodating. He’s a rocking server!",
+          "date": "2026-12-17",
+          "rating": 5
+        },
+        {
+          "reviewer": "Hazal Apaydin",
+          "text": "Our server Brooke was great , the food was amazing. Will definitely come again soon !",
+          "date": "2026-12-15",
+          "rating": 5
+        },
+        {
+          "reviewer": "M G",
+          "text": "There are 4 LOCAL Public Eatery locations in Toronto. I visited the Leaside location. I went there after work with my colleagues. The restaurant was moderately busy at the time.\n\nUnfortunately my order was incorrect by accident, but was rectified right away. My server was apologetic and dealt with it professionally. She was very pleasant overall.\n\nI enjoyed my time there with my colleagues. I will be returning in the future. The only thing is the lack of availability of parking. I was lucky to find a spot, while my colleagues had to park in the residential area.",
+          "date": "2026-12-15",
+          "rating": 4
+        },
+        {
+          "reviewer": "Avery Clute",
+          "text": "Came for Trivia and had Will as our server. He was so friendly and attentive.",
+          "date": "2026-12-09",
+          "rating": 5
+        },
+        {
+          "reviewer": "Katelyn Rossos",
+          "text": "Will was the best!!!",
+          "date": "2026-12-09",
+          "rating": 5
+        },
+        {
+          "reviewer": "Tasha Cory",
+          "text": "Will was great!",
+          "date": "2026-12-09",
+          "rating": 5
+        },
+        {
+          "reviewer": "Robin Graham",
+          "text": "Will was so awesome! We came for trivia and it was hard!",
+          "date": "2026-12-09",
+          "rating": 5
+        },
+        {
+          "reviewer": "Chloe Ransom",
+          "text": "Will was so nice!!",
+          "date": "2026-12-09",
+          "rating": 5
+        },
+        {
+          "reviewer": "mark trenholm",
+          "text": "We’re served by Will tonight.  He was so helpful with the kids and trivia.",
+          "date": "2026-12-09",
+          "rating": 5
+        },
+        {
+          "reviewer": "Matt Irvine",
+          "text": "Had a great Monday night with Kristina as our server, will be back in her section on Monday nights!",
+          "date": "2026-12-08",
+          "rating": 5
+        },
+        {
+          "reviewer": "Ryan",
+          "text": "Delicious food and great service from Brooke! Really enjoyed our brunch and will definitely be back",
+          "date": "2026-12-06",
+          "rating": 4
+        },
+        {
+          "reviewer": "Keziah K",
+          "text": "Maria was a fantastic server. She was super friendly and knowledgeable about the menu and provided recommendations. Will definitely be back :)",
+          "date": "2026-12-06",
+          "rating": 5
+        },
+        {
+          "reviewer": "Adrian Pinto",
+          "text": "Great experience for Trivia Night on Tuesday. Harrison was amazing. He was very fun and attentive! Will definitely come back.",
+          "date": "2026-12-02",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Maggie",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Kyle A (TheFoodDude)",
+          "text": "Maggie was a great help. Food was good.",
+          "date": "2026-12-17",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Krystal",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Marie",
+          "text": "Krystal was our server, and she was amazing! She was so friendly and easy to chat with, and she made us feel welcome right away. We’d happily come back and ask to sit in her section again. Thanks for taking such great care of us, Krystal!",
+          "date": "2026-12-07",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Addy",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Annabee",
+          "text": "Addison is amazing, and so is the food! We love coming here to eat after playing Pickleball down the street. Highly recommend!",
+          "date": "2026-12-12",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "pie",
+      "count": 2,
+      "reviews": [
+        {
+          "reviewer": "Ryan Cooper",
+          "text": "Food was exceptional. The enchiladas, the fires and Banna cream pie were exceptional. The refills on the pints and Diet Coke were consistent. Thanks to our server Danielle",
+          "date": "2026-12-13",
+          "rating": 5
+        },
+        {
+          "reviewer": "Filip Imbrogno",
+          "text": "Michael and Christina were fantastic and the banana cream pie was phenomenal. Would come back anytime.",
+          "date": "2026-12-06",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "tacos",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Columbia Roy",
+          "text": "The fish tacos were great, big thanks to Brooke for attentive and friendly service.",
+          "date": "2026-12-15",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "server": "tonight",
+      "count": 3,
+      "reviews": [
+        {
+          "reviewer": "Joel Gibson",
+          "text": "Will was our server tonight, and he was amazing! Super friendly, attentive, and accommodating. He’s a rocking server!",
+          "date": "2026-12-17",
+          "rating": 5
+        },
+        {
+          "reviewer": "mark trenholm",
+          "text": "We’re served by Will tonight.  He was so helpful with the kids and trivia.",
+          "date": "2026-12-09",
+          "rating": 5
+        },
+        {
+          "reviewer": "Grace Main",
+          "text": "Nicola was super accommodating to our food allergies tonight. She went above and beyond running up and down the stairs to double check the food was safe for my celiac friend. She was extremely personable and fun  and overall a really sweet person. I’d happily come again!",
+          "date": "2026-12-05",
+          "rating": 5
+        }
+      ]
+    }
+  ]
 }
