@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-19T00:10:57.452Z",
-  "reviewCount": 82,
-  "qualifyingReviewCount": 81,
+  "processedAt": "2026-12-19T05:18:17.474Z",
+  "reviewCount": 83,
+  "qualifyingReviewCount": 82,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -90,62 +90,62 @@
     },
     {
       "rank": 16,
-      "server": "Krystal",
+      "server": "Derka",
       "count": 1
     },
     {
       "rank": 17,
-      "server": "Matthew",
+      "server": "Krystal",
       "count": 1
     },
     {
       "rank": 18,
-      "server": "Michael",
+      "server": "Matthew",
       "count": 1
     },
     {
       "rank": 19,
-      "server": "tacos",
+      "server": "Michael",
       "count": 1
     },
     {
       "rank": 20,
+      "server": "tacos",
+      "count": 1
+    },
+    {
+      "rank": 21,
       "server": "Akiko",
       "count": 0
     },
     {
-      "rank": 21,
+      "rank": 22,
       "server": "Alessia",
       "count": 0
     },
     {
-      "rank": 22,
+      "rank": 23,
       "server": "Annabel",
       "count": 0
     },
     {
-      "rank": 23,
+      "rank": 24,
       "server": "Ashley",
       "count": 0
     },
     {
-      "rank": 24,
+      "rank": 25,
       "server": "Blake",
       "count": 0
     },
     {
-      "rank": 25,
+      "rank": 26,
       "server": "Carolina",
       "count": 0
     },
     {
-      "rank": 26,
-      "server": "Colleen",
-      "count": 0
-    },
-    {
       "rank": 27,
-      "server": "Derka",
+      "server": "Colleen",
       "count": 0
     },
     {
@@ -496,6 +496,18 @@
           "reviewer": "Lindsey Allen",
           "text": "Alex and Kaitlyn were very friendly and attentive. Amazing service at our favourite place to come.",
           "date": "2026-12-12",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "server": "Derka",
+      "count": 1,
+      "reviews": [
+        {
+          "reviewer": "Antonella Montini",
+          "text": "This was my first time here and food was absolutely delicious!  You get a free beer while you wait for a table.  Derks (our server) was so friendly, gave awesome recommendations!  Server was overall above and beyond!",
+          "date": "2026-12-19",
           "rating": 5
         }
       ]

@@ -1,8 +1,16 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-19T00:10:57.248Z",
-  "reviewCount": 82,
+  "fetchedAt": "2026-12-19T05:18:17.384Z",
+  "reviewCount": 83,
   "reviews": [
+    {
+      "reviewId": "6100083315513080566",
+      "reviewer": "Antonella Montini",
+      "rating": 5,
+      "text": "This was my first time here and food was absolutely delicious!  You get a free beer while you wait for a table.  Derks (our server) was so friendly, gave awesome recommendations!  Server was overall above and beyond!",
+      "reviewDate": "2026-12-19T03:09:46.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6099691975513041632",
       "reviewer": "Michael Perry",
