@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-19T10:56:47.042Z",
-  "reviewCount": 85,
+  "fetchedAt": "2026-12-19T15:47:21.973Z",
+  "reviewCount": 88,
   "reviews": [
     {
       "reviewId": "6100398645513112044",
@@ -12,11 +12,35 @@
       "source": "GOOGLE"
     },
     {
+      "reviewId": "6101082375513180338",
+      "reviewer": "Josh Heldman",
+      "rating": 5,
+      "text": "Amazing service for what was offered. Colleen was excellent for our surprise party and served our party of 30+ stupendously.  Would return.",
+      "reviewDate": "2026-12-19T04:44:07.000Z",
+      "source": "GOOGLE"
+    },
+    {
       "reviewId": "6100269985513099191",
       "reviewer": "Sam King",
       "rating": 5,
       "text": "Colleen was amazing",
       "reviewDate": "2026-12-19T04:42:11.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6100723465513144509",
+      "reviewer": "will rands",
+      "rating": 5,
+      "text": "Colleen was the best",
+      "reviewDate": "2026-12-19T04:41:58.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6101184895513190545",
+      "reviewer": "Leonor Navia",
+      "rating": 5,
+      "text": "Loved my salmon, excellent service. Derks was super nice. Great recomendation.",
+      "reviewDate": "2026-12-19T03:17:49.000Z",
       "source": "GOOGLE"
     },
     {

@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-19T10:56:47.129Z",
-  "reviewCount": 85,
-  "qualifyingReviewCount": 84,
+  "processedAt": "2026-12-19T15:47:22.413Z",
+  "reviewCount": 88,
+  "qualifyingReviewCount": 87,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -45,57 +45,57 @@
     },
     {
       "rank": 7,
-      "server": "Harrison",
+      "server": "Colleen",
       "count": 3
     },
     {
       "rank": 8,
-      "server": "tonight",
+      "server": "Derka",
       "count": 3
     },
     {
       "rank": 9,
+      "server": "Harrison",
+      "count": 3
+    },
+    {
+      "rank": 10,
+      "server": "tonight",
+      "count": 3
+    },
+    {
+      "rank": 11,
       "server": "Alex",
       "count": 2
     },
     {
-      "rank": 10,
+      "rank": 12,
       "server": "Danielle",
       "count": 2
     },
     {
-      "rank": 11,
-      "server": "Derka",
-      "count": 2
-    },
-    {
-      "rank": 12,
+      "rank": 13,
       "server": "Kaitlyn S",
       "count": 2
     },
     {
-      "rank": 13,
+      "rank": 14,
       "server": "Maggie",
       "count": 2
     },
     {
-      "rank": 14,
+      "rank": 15,
       "server": "Nicola",
       "count": 2
     },
     {
-      "rank": 15,
+      "rank": 16,
       "server": "pie",
       "count": 2
     },
     {
-      "rank": 16,
-      "server": "Addy",
-      "count": 1
-    },
-    {
       "rank": 17,
-      "server": "Colleen",
+      "server": "Addy",
       "count": 1
     },
     {
@@ -502,11 +502,17 @@
     },
     {
       "server": "Derka",
-      "count": 2,
+      "count": 3,
       "reviews": [
         {
           "reviewer": "Aidan Saint",
           "text": "Derka is an amazing server !!",
+          "date": "2026-12-19",
+          "rating": 5
+        },
+        {
+          "reviewer": "Leonor Navia",
+          "text": "Loved my salmon, excellent service. Derks was super nice. Great recomendation.",
           "date": "2026-12-19",
           "rating": 5
         },
@@ -700,11 +706,23 @@
     },
     {
       "server": "Colleen",
-      "count": 1,
+      "count": 3,
       "reviews": [
+        {
+          "reviewer": "Josh Heldman",
+          "text": "Amazing service for what was offered. Colleen was excellent for our surprise party and served our party of 30+ stupendously.  Would return.",
+          "date": "2026-12-19",
+          "rating": 5
+        },
         {
           "reviewer": "Sam King",
           "text": "Colleen was amazing",
+          "date": "2026-12-19",
+          "rating": 5
+        },
+        {
+          "reviewer": "will rands",
+          "text": "Colleen was the best",
           "date": "2026-12-19",
           "rating": 5
         }
