@@ -1,8 +1,40 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-18T20:49:53.366Z",
-  "reviewCount": 76,
+  "fetchedAt": "2026-12-19T00:10:57.248Z",
+  "reviewCount": 82,
   "reviews": [
+    {
+      "reviewId": "6099691975513041632",
+      "reviewer": "Michael Perry",
+      "rating": 5,
+      "text": "Maria was great! Easy to grab parking across the street in the plaza.",
+      "reviewDate": "2026-12-17T23:43:29.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6099691985513041633",
+      "reviewer": "Deery Lou",
+      "rating": 5,
+      "text": "Harrison was a wonderful and attentive waiter. The food and drinks were great thank you for another great Trivia Night! :)",
+      "reviewDate": "2026-12-17T14:01:40.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6099691995513041634",
+      "reviewer": "K K",
+      "rating": 5,
+      "text": "Great bar)eatery in the area. Food was good but not spectacular. It's a big location so great for a large group. Service was very good.",
+      "reviewDate": "2026-12-17T09:54:16.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6099692003513041635",
+      "reviewer": "V A",
+      "rating": 3,
+      "text": "",
+      "reviewDate": "2026-12-17T06:54:27.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6096506735512724872",
       "reviewer": "Joel Gibson",
@@ -17,6 +49,22 @@
       "rating": 5,
       "text": "Maggie was a great help. Food was good.",
       "reviewDate": "2026-12-17T01:57:55.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6099692025513041637",
+      "reviewer": "Ben Satchel",
+      "rating": 5,
+      "text": "I like it but mark pelz said it’s ass",
+      "reviewDate": "2026-12-17T01:57:41.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6099692035513041638",
+      "reviewer": "Quant",
+      "rating": 5,
+      "text": "Shoutout Maggie!",
+      "reviewDate": "2026-12-17T01:50:03.000Z",
       "source": "GOOGLE"
     },
     {

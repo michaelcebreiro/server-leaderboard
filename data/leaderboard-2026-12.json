@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-18T20:49:53.437Z",
-  "reviewCount": 76,
-  "qualifyingReviewCount": 76,
+  "processedAt": "2026-12-19T00:10:57.452Z",
+  "reviewCount": 82,
+  "qualifyingReviewCount": 81,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -15,13 +15,13 @@
   "standings": [
     {
       "rank": 1,
-      "server": "Will",
+      "server": "Maria",
       "count": 13
     },
     {
       "rank": 2,
-      "server": "Maria",
-      "count": 12
+      "server": "Will",
+      "count": 13
     },
     {
       "rank": 3,
@@ -45,22 +45,22 @@
     },
     {
       "rank": 7,
-      "server": "tonight",
+      "server": "Harrison",
       "count": 3
     },
     {
       "rank": 8,
+      "server": "tonight",
+      "count": 3
+    },
+    {
+      "rank": 9,
       "server": "Alex",
       "count": 2
     },
     {
-      "rank": 9,
-      "server": "Danielle",
-      "count": 2
-    },
-    {
       "rank": 10,
-      "server": "Harrison",
+      "server": "Danielle",
       "count": 2
     },
     {
@@ -70,27 +70,27 @@
     },
     {
       "rank": 12,
-      "server": "Nicola",
+      "server": "Maggie",
       "count": 2
     },
     {
       "rank": 13,
-      "server": "pie",
+      "server": "Nicola",
       "count": 2
     },
     {
       "rank": 14,
+      "server": "pie",
+      "count": 2
+    },
+    {
+      "rank": 15,
       "server": "Addy",
       "count": 1
     },
     {
-      "rank": 15,
-      "server": "Krystal",
-      "count": 1
-    },
-    {
       "rank": 16,
-      "server": "Maggie",
+      "server": "Krystal",
       "count": 1
     },
     {
@@ -262,8 +262,14 @@
     },
     {
       "server": "Maria",
-      "count": 12,
+      "count": 13,
       "reviews": [
+        {
+          "reviewer": "Michael Perry",
+          "text": "Maria was great! Easy to grab parking across the street in the plaza.",
+          "date": "2026-12-17",
+          "rating": 5
+        },
         {
           "reviewer": "Claire Ma",
           "text": "Great food and Amazing service from Maria❤️we had an amazing time 🥰",
@@ -454,8 +460,14 @@
     },
     {
       "server": "Harrison",
-      "count": 2,
+      "count": 3,
       "reviews": [
+        {
+          "reviewer": "Deery Lou",
+          "text": "Harrison was a wonderful and attentive waiter. The food and drinks were great thank you for another great Trivia Night! :)",
+          "date": "2026-12-17",
+          "rating": 5
+        },
         {
           "reviewer": "Irina Marukhnyak",
           "text": "Have been here a few times and today Dec 8/26, wonderful service by Harrison. Attentive, friendly, patient and very helpful.  A great vibe and atmosphere a must try.  Super yummy shrimp dumpling and deluxe burger. Highly recommended, we shall be back soon. Thanks so much",
@@ -670,11 +682,17 @@
     },
     {
       "server": "Maggie",
-      "count": 1,
+      "count": 2,
       "reviews": [
         {
           "reviewer": "Kyle A (TheFoodDude)",
           "text": "Maggie was a great help. Food was good.",
+          "date": "2026-12-17",
+          "rating": 5
+        },
+        {
+          "reviewer": "Quant",
+          "text": "Shoutout Maggie!",
           "date": "2026-12-17",
           "rating": 5
         }
