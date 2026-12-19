@@ -1,8 +1,24 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-19T05:18:17.384Z",
-  "reviewCount": 83,
+  "fetchedAt": "2026-12-19T10:56:47.042Z",
+  "reviewCount": 85,
   "reviews": [
+    {
+      "reviewId": "6100398645513112044",
+      "reviewer": "Aidan Saint",
+      "rating": 5,
+      "text": "Derka is an amazing server !!",
+      "reviewDate": "2026-12-19T06:54:50.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6100269985513099191",
+      "reviewer": "Sam King",
+      "rating": 5,
+      "text": "Colleen was amazing",
+      "reviewDate": "2026-12-19T04:42:11.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6100083315513080566",
       "reviewer": "Antonella Montini",
