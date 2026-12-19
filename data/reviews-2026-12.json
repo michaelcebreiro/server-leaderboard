@@ -1,8 +1,24 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-19T15:47:21.973Z",
-  "reviewCount": 88,
+  "fetchedAt": "2026-12-19T19:37:35.650Z",
+  "reviewCount": 90,
   "reviews": [
+    {
+      "reviewId": "6101571025513229001",
+      "reviewer": "Macgregor Spinks",
+      "rating": 5,
+      "text": "Always a great meal and terrific service!",
+      "reviewDate": "2026-12-19T18:50:56.000Z",
+      "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6101561605513228075",
+      "reviewer": "Anton T",
+      "rating": 5,
+      "text": "Our server Asia was so sweet and awesome! Not massive portions but very tasty",
+      "reviewDate": "2026-12-19T18:40:24.000Z",
+      "source": "GOOGLE"
+    },
     {
       "reviewId": "6100398645513112044",
       "reviewer": "Aidan Saint",

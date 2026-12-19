@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-19T15:47:22.413Z",
-  "reviewCount": 88,
-  "qualifyingReviewCount": 87,
+  "processedAt": "2026-12-19T19:37:35.725Z",
+  "reviewCount": 90,
+  "qualifyingReviewCount": 89,
   "thresholds": {
     "first": 20,
     "second": 15
@@ -35,13 +35,13 @@
     },
     {
       "rank": 5,
-      "server": "Christina",
+      "server": "Aisia",
       "count": 4
     },
     {
       "rank": 6,
-      "server": "Aisia",
-      "count": 3
+      "server": "Christina",
+      "count": 4
     },
     {
       "rank": 7,
@@ -526,8 +526,14 @@
     },
     {
       "server": "Aisia",
-      "count": 3,
+      "count": 4,
       "reviews": [
+        {
+          "reviewer": "Anton T",
+          "text": "Our server Asia was so sweet and awesome! Not massive portions but very tasty",
+          "date": "2026-12-19",
+          "rating": 5
+        },
         {
           "reviewer": "Steven Martin",
           "text": "Aisia was awesome. Terrific server.",
