@@ -223,10 +223,6 @@
       ]
     },
     {
-      "name": "pie",
-      "aliases": []
-    },
-    {
       "name": "tacos",
       "aliases": []
     },
@@ -265,6 +261,7 @@
     "Sofie",
     "floor",
     "Kayla",
-    "attitude"
+    "attitude",
+    "pie"
   ]
 }
