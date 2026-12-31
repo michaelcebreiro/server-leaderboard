@@ -221,10 +221,6 @@
       "aliases": [
         "Addison"
       ]
-    },
-    {
-      "name": "tonight",
-      "aliases": []
     }
   ],
   "removed": [
@@ -259,6 +255,7 @@
     "Kayla",
     "attitude",
     "pie",
-    "tacos"
+    "tacos",
+    "tonight"
   ]
 }
