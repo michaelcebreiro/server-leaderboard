@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "fetchedAt": "2026-12-31T20:20:03.599Z",
-  "reviewCount": 106,
+  "fetchedAt": "2026-12-31T23:20:03.484Z",
+  "reviewCount": 110,
   "reviews": [
     {
       "reviewId": "6126503305515714907",
@@ -10,6 +10,38 @@
       "text": "",
       "reviewDate": "2026-12-31T18:26:20.000Z",
       "source": "GOOGLE"
+    },
+    {
+      "reviewId": "6126829015515747358",
+      "reviewer": "Stephanie",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-12-31T02:30:05.000Z",
+      "source": "OPENTABLE"
+    },
+    {
+      "reviewId": "6126829025515747359",
+      "reviewer": "Lesley",
+      "rating": 5,
+      "text": "Staff were very attentive.   I have celiac disease and they were very knowledgeable about my dietary needs and quite accommodating.  I ate a safe, delicious meal and it was great.  The atmosphere was vibrant and fun.  A great place to enjoy good food and visit with friends.",
+      "reviewDate": "2026-12-31T02:01:29.000Z",
+      "source": "OPENTABLE"
+    },
+    {
+      "reviewId": "6126829035515747360",
+      "reviewer": "Abraham",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-12-30T21:32:45.000Z",
+      "source": "OPENTABLE"
+    },
+    {
+      "reviewId": "6126829045515747361",
+      "reviewer": "Victor",
+      "rating": 5,
+      "text": "",
+      "reviewDate": "2026-12-30T17:26:21.000Z",
+      "source": "OPENTABLE"
     },
     {
       "reviewId": "6122037375515269113",
