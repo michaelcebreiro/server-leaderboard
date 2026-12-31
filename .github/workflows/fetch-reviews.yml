@@ -1,11 +1,7 @@
 name: Fetch Birdeye Reviews
 
 on:
-  # Run every 15 minutes
-  schedule:
-    - cron: '*/15 * * * *'
-
-  # Allow manual trigger from GitHub Actions tab
+  # No schedule: Birdeye refuses GitHub's servers since 31 Dec 2026, so the updates run on Michael's PC
   workflow_dispatch:
     inputs:
       month:
