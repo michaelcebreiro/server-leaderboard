@@ -56,6 +56,15 @@ function httpsGet(url, headers) {
   });
 }
 
+// Birdeye sometimes leaves out rdate or sends it as text, so take the first date that parses.
+function reviewTime(r) {
+  for (const v of [r.rdate, r.reviewDate, r.createdDate]) {
+    const t = new Date(/^\d+$/.test(v) ? Number(v) : v ?? NaN).getTime();
+    if (t > 0) return t;
+  }
+  return null;
+}
+
 async function fetchAll() {
   const allReviews = [];
   const PAGE_SIZE = 200;
@@ -81,18 +90,24 @@ async function fetchAll() {
     allReviews.push(...page);
     console.log(`  Got ${page.length} reviews (total so far: ${allReviews.length})`);
 
+    const times = page.map(reviewTime).filter(Boolean);
+    // Fail here rather than save an empty month over good data
+    if (!times.length && (page.length || sindex === 0)) {
+      const r = page[0] ?? {};
+      throw new Error(`No usable review dates at sindex=${sindex}. rdate=${JSON.stringify(r.rdate)}, ` +
+        `reviewDate=${JSON.stringify(r.reviewDate)}, fields: ${Object.keys(r).join(', ') || 'none'}`);
+    }
+
     // Reviews come newest-first; stop paginating once we've passed our date range
-    const oldestInPage = page.length ? (page[page.length - 1].rdate ?? Infinity) : 0;
-    if (page.length < PAGE_SIZE || oldestInPage < startDate) {
+    if (page.length < PAGE_SIZE || times[times.length - 1] < startDate) {
       fetchedAll = true;
     } else {
       sindex += PAGE_SIZE;
     }
   }
 
-  // Filter to the target month using rdate (epoch ms)
   return allReviews.filter(r => {
-    const ts = r.rdate ?? 0;
+    const ts = reviewTime(r) ?? 0;
     return ts >= startDate && ts <= endDate;
   });
 }
@@ -105,15 +120,14 @@ function normalise(r) {
     r.reviewer?.nickName ?? r.reviewer?.firstName ?? r.reviewerName ?? 'Unknown';
   const text =
     r.comments ?? r.reviewText ?? r.text ?? r.body ?? '';
-  // Prefer rdate (epoch ms) for reliable parsing; fall back to reviewDate string
-  const dateVal = r.rdate ?? r.reviewDate ?? r.createdDate ?? null;
+  const time = reviewTime(r);
 
   return {
     reviewId:   String(r.reviewId ?? r.id ?? ''),
     reviewer:   String(reviewer).trim(),
     rating,
     text:       String(text).trim(),
-    reviewDate: dateVal ? new Date(typeof dateVal === 'number' ? dateVal : dateVal).toISOString() : null,
+    reviewDate: time ? new Date(time).toISOString() : null,
     source:     String(r.sourceType ?? r.source ?? '').toUpperCase(),
   };
 }
