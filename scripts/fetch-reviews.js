@@ -78,6 +78,8 @@ async function fetchAll() {
     console.log(`  Fetching page sindex=${sindex}...`);
     const data = await httpsGet(url, {
       'x-api-key': API_KEY,
+      // Birdeye's firewall answers 403 to requests without a User-Agent, and Node sends none
+      'User-Agent': 'review-fetcher/1.0',
       'Content-Type': 'application/json'
     });
 
