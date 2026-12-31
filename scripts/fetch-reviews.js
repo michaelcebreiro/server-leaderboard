@@ -56,9 +56,9 @@ function httpsGet(url, headers) {
   });
 }
 
-// Birdeye sometimes leaves out rdate or sends it as text, so take the first date that parses.
+// Birdeye renamed rdate to rDate in December 2026. reviewDate has no time and can be a day out, so it comes last.
 function reviewTime(r) {
-  for (const v of [r.rdate, r.reviewDate, r.createdDate]) {
+  for (const v of [r.rDate, r.rdate, r.reviewDate, r.createdDate]) {
     const t = new Date(/^\d+$/.test(v) ? Number(v) : v ?? NaN).getTime();
     if (t > 0) return t;
   }
@@ -78,8 +78,8 @@ async function fetchAll() {
     console.log(`  Fetching page sindex=${sindex}...`);
     const data = await httpsGet(url, {
       'x-api-key': API_KEY,
-      // Birdeye's firewall answers 403 to requests without a User-Agent, and Node sends none
-      'User-Agent': 'review-fetcher/1.0',
+      // Birdeye's firewall answers 403 unless the User-Agent has this form
+      'User-Agent': 'Mozilla/5.0 (compatible; review-fetcher/1.0)',
       'Content-Type': 'application/json'
     });
 
@@ -96,7 +96,7 @@ async function fetchAll() {
     // Fail here rather than save an empty month over good data
     if (!times.length && (page.length || sindex === 0)) {
       const r = page[0] ?? {};
-      throw new Error(`No usable review dates at sindex=${sindex}. rdate=${JSON.stringify(r.rdate)}, ` +
+      throw new Error(`No usable review dates at sindex=${sindex}. rDate=${JSON.stringify(r.rDate)}, ` +
         `reviewDate=${JSON.stringify(r.reviewDate)}, fields: ${Object.keys(r).join(', ') || 'none'}`);
     }
 
