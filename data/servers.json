@@ -223,10 +223,6 @@
       ]
     },
     {
-      "name": "tacos",
-      "aliases": []
-    },
-    {
       "name": "tonight",
       "aliases": []
     }
@@ -262,6 +258,7 @@
     "floor",
     "Kayla",
     "attitude",
-    "pie"
+    "pie",
+    "tacos"
   ]
 }
