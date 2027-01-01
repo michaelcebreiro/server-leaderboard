@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "processedAt": "2026-12-31T23:20:03.563Z",
+  "processedAt": "2027-01-01T02:20:03.699Z",
   "reviewCount": 110,
   "qualifyingReviewCount": 109,
   "thresholds": {
@@ -8,7 +8,7 @@
     "second": 15
   },
   "winners": {
-    "finalized": false,
+    "finalized": true,
     "first": null,
     "second": null
   },
