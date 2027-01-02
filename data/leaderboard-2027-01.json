@@ -1,8 +1,8 @@
 {
   "month": "2027-01",
-  "processedAt": "2027-01-01T23:20:03.853Z",
-  "reviewCount": 1,
-  "qualifyingReviewCount": 1,
+  "processedAt": "2027-01-02T02:20:04.187Z",
+  "reviewCount": 4,
+  "qualifyingReviewCount": 3,
   "thresholds": {
     "first": 20,
     "second": 15
